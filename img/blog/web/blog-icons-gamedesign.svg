@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #005d8d;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: #c7e8f9;
+      }
+    </style>
+  </defs>
+  <g id="Cirkel">
+    <circle class="cls-2" cx="89.48" cy="90" r="80"/>
+  </g>
+  <g id="Iconen">
+    <path class="cls-1" d="M104.09,111.76v32.18h-18.44c0-4.44-1.8-8.47-4.71-11.38-2.92-2.91-6.94-4.71-11.38-4.71-8.89,0-16.09,7.2-16.09,16.09h-18.45v-32.18h69.07Z"/>
+    <rect class="cls-1" x="109.44" y="111.76" width="32.18" height="32.18"/>
+    <rect class="cls-1" x="90.88" y="75.87" width="32.18" height="32.18"/>
+    <polygon class="cls-1" points="107.19 43.13 75.25 72.09 139.14 72.09 107.19 43.13"/>
+  </g>
+</svg>

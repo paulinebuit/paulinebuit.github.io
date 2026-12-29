@@ -1,0 +1,126 @@
+/* Blog: overzicht (blog/index.html) en artikelpagina's — aanvulling op style.css */
+
+/* zijbalk links met zoeken en onderwerpen; blijft staan tijdens het scrollen (computer) */
+.bl-raster { display: grid; gap: 2rem 3rem; }
+@media (min-width: 900px) {
+  .bl-raster { grid-template-columns: 210px 1fr; align-items: start; }
+  .bl-zij { position: sticky; top: 6rem; }
+}
+.bl-zij h6 { margin: 1.5rem 0 .6rem; }
+.bl-zoek { position: relative; display: block; margin: 0; }
+.bl-zoek input { width: 100%; font: inherit; font-size: .95rem; padding: .55rem .9rem .55rem 2.4rem; border: 1px solid var(--rand); border-radius: var(--hoek-knop); background: var(--wit); }
+.bl-zoek input:focus { outline: 2px solid var(--blauw-donker); outline-offset: 0; border-color: var(--blauw-donker); }
+.bl-zoek svg { position: absolute; left: .8rem; top: 50%; translate: 0 -50%; width: 1rem; height: 1rem; color: var(--tekst-zacht); }
+.bl-tags { list-style: none; margin: 0; padding: 0; display: grid; gap: .1rem; }
+.bl-tags a, .bl-tags button {
+  display: flex; justify-content: space-between; gap: .5rem; width: 100%;
+  padding: .45rem .7rem; border: 0; border-radius: var(--hoek-knop); background: none;
+  font: inherit; font-size: .95rem; color: var(--tekst); text-align: left; text-decoration: none; cursor: pointer;
+}
+.bl-tags a:hover, .bl-tags button:hover { background: var(--blauw-licht); color: var(--blauw-donker); }
+.sectie--licht .bl-tags a:hover, .sectie--licht .bl-tags button:hover { background: var(--wit); }
+.bl-tags [aria-pressed="true"], .bl-tags [aria-current] { background: var(--blauw-donker) !important; color: var(--wit) !important; }
+.bl-tags .aantal { font-size: .8em; opacity: .7; }
+@media (max-width: 899px) {   /* telefoon en tablet: onderwerpen als knoppen boven de berichten */
+  .bl-zij { position: static; }
+  .bl-tags { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .bl-tags a, .bl-tags button { width: auto; border: 1px solid var(--rand); background: var(--wit); }
+  .bl-zij h6 { margin-top: 1rem; }
+}
+
+/* berichten: liggende kaarten, allemaal even hoog (de hoogte van het plaatje) */
+.bl-lijst { display: grid; gap: 1.25rem; }
+.bl-lijst--ook { max-width: calc(900px); }
+.bl-bericht { position: relative; display: grid; grid-template-columns: 180px 1fr; gap: 1.5rem; height: 180px;   /* vierkant plaatje links */
+  background: var(--wit); border-radius: var(--hoek); box-shadow: var(--schaduw); overflow: hidden; transition: box-shadow .2s; }
+.bl-bericht:hover { box-shadow: var(--schaduw-hover); }
+.bl-bericht[hidden] { display: none; }
+.bl-plaatje { display: block; width: 100%; height: 100%; object-fit: cover; }
+.bl-beeld--leeg { width: 100%; height: 100%; background: var(--blauw-licht); }
+.bl-tekst { align-self: center; padding-right: 1.25rem; min-width: 0; }
+.bl-tekst .labels { margin-bottom: .35rem; }
+/* datum en leestijd onderaan een blokje: klein en lichtgrijs */
+.bl-meta.bl-meta--klein { font-size: .75rem; color: #8a97a2; }
+.bl-tekst .label, .ar-kop .label { background: var(--blauw-licht); color: var(--blauw-donker); }   /* sobere tags: allemaal gelijk */
+.bl-tekst h3 { font-size: 1.15rem; margin: 0 0 .2rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bl-tekst h3 a { color: var(--tekst); text-decoration: none; }
+.bl-tekst h3 a::after { content: ""; position: absolute; inset: 0; }   /* hele kaart klikbaar */
+.bl-bericht:hover h3 a { color: var(--blauw-donker); }
+.bl-intro { font-size: .92rem; line-height: 1.5; color: var(--tekst-zacht); margin: 0 0 .3rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.bl-meta { font-size: .82rem; color: var(--tekst-zacht); margin: 0; }
+.bl-geen { color: var(--tekst-zacht); }
+@media (max-width: 599px) {
+  .bl-bericht { grid-template-columns: 120px 1fr; gap: .9rem; height: 120px; }
+  .bl-tekst { padding-right: .8rem; }
+  .bl-tekst h3 { font-size: 1rem; white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .bl-intro { display: none; }   /* op de telefoon is er geen ruimte voor de eerste zinnen */
+  .bl-tekst .labels { flex-wrap: nowrap; overflow: hidden; }   /* tags op één regel, anders past het blokje niet */
+  .bl-tekst .label { flex: none; }
+}
+
+/* artikel */
+.ar { max-width: 760px; min-width: 0; }
+.ar-kop { margin-bottom: 2rem; }
+.ar-kop .bl-meta { margin-bottom: .5rem; }
+.ar-kop h1 { margin: 0 0 .6rem; }
+.ar-beeld { display: block; width: 100%; height: auto; border-radius: var(--hoek); }
+.ar-beeld.bl-beeld--leeg { display: none; }
+/* plaatje naast de titel */
+@media (min-width: 700px) { .ar--naast .ar-kop { display: grid; grid-template-columns: 1fr 38%; gap: 2rem; align-items: center; } }
+.ar--naast .ar-kop .ar-beeld { margin-top: 1.25rem; }
+@media (min-width: 700px) { .ar--naast .ar-kop .ar-beeld { margin-top: 0; } }
+/* plaatje rechts in de tekst, half zo breed; de tekst loopt eromheen */
+.ar--rechts .ar-tekst > .ar-beeld { margin: 0 0 1.5rem; }
+@media (min-width: 700px) { .ar--rechts .ar-tekst > .ar-beeld { float: right; width: 45%; margin: .35rem 0 1rem 2rem; } }
+.ar-tekst h2, .ar-tekst h3 { clear: none; }
+.ar-tekst::after { content: ""; display: table; clear: both; }
+.ar-tekst p, .ar-tekst li { font-size: 1.05rem; line-height: 1.7; }
+/* tussenkoppen in een artikel een slagje kleiner dan op de rest van de site:
+   h2 ziet eruit als een gewone H3, h3 nog iets kleiner. In de code blijven het h2 en h3 (goed voor Google) */
+.ar-tekst h2 { font-size: 1.3rem; margin: 1.8em 0 .4em; }
+.ar-tekst h3 { font-size: 1.12rem; margin: 1.5em 0 .3em; }
+.ar-tekst ul, .ar-tekst ol { padding-left: 1.3em; }
+.ar-tekst li::marker { color: var(--blauw); }
+.ar-tekst img { max-width: 100%; height: auto; border-radius: var(--hoek); }
+/* citaat: cursief, met een rechtopstaand blauw streepje over de hele hoogte (het lichtblauwe vlak is voor de oproepen onderaan) */
+.ar-tekst blockquote { position: relative; margin: 1.6em 0; padding: 0 0 0 1.4rem; font-style: italic; }
+.ar-tekst blockquote::before { content: ""; position: absolute; left: 0; top: .2em; bottom: .2em; width: 3px; border-radius: 2px; background: var(--blauw); }
+.ar-tekst blockquote > :last-child { margin-bottom: 0; }
+.ar-volgt { color: var(--tekst-zacht); font-style: italic; }
+.ar-tekst h5 { margin: 1.4em 0 .3em; }
+.ar-tekst h5 + p { margin-top: 0; }
+.ar-meer { margin-top: 2rem; padding: 1rem 1.25rem; background: var(--blauw-licht); border-radius: var(--hoek); color: var(--blauw-donker); font-size: 1.05rem; }   /* 'Meer weten?' onderaan */
+.ar-knop { margin: 1.5rem 0; }
+.ar-video a { font-weight: 600; }
+.ar-fig { margin: 1.5rem 0; }
+.ar-fig img { display: block; }
+@media (min-width: 700px) {
+  .ar-fig--rechts { float: right; max-width: 40%; margin: .3rem 0 1rem 1.5rem; }
+  .ar-fig--links { float: left; max-width: 40%; margin: .3rem 1.5rem 1rem 0; }
+}
+.ar-fig--leeg { padding: 2rem 1rem; background: var(--blauw-licht); color: var(--tekst-zacht); text-align: center; font-size: .85rem; border-radius: var(--hoek); }
+.ar-terug { margin-top: 2.5rem; }
+
+/* Eén ding anders: kleur van de knop in het opsommingsteken */
+.ar-tekst li.knop-inhoud::marker   { color: var(--blauw); }
+.ar-tekst li.knop-vorm::marker     { color: var(--oranje); }
+.ar-tekst li.knop-aanpak::marker   { color: var(--groen); }
+.ar-tekst li.knop-situatie::marker { color: #5c3a8c; }   /* paars van het ontwerpbord */
+
+/* Eén ding anders: streep naast het citaat in de kleur van de knop; de beginopdracht lichtgrijs */
+.ar-tekst blockquote.knop-begin::before    { background: #c3cbd1; }
+.ar-tekst blockquote.knop-inhoud::before   { background: var(--blauw); }
+.ar-tekst blockquote.knop-vorm::before     { background: var(--oranje); }
+.ar-tekst blockquote.knop-aanpak::before   { background: var(--groen); }
+.ar-tekst blockquote.knop-situatie::before { background: #5c3a8c; }
+
+/* plaatjes in de blokjes: ronde, doorzichtige icoontjes in het witte vlak; foto's rond uitgesneden, even groot als de icoontjes */
+.bl-bericht { gap: .75rem; }
+.bl-beeld { display: flex; align-items: center; justify-content: center; }
+.bl-plaatje--icoon { object-fit: contain; padding: 8px; }   /* ruimte rond de cirkel; kleiner getal = grotere cirkel */
+.bl-plaatje--foto, .bl-beeld .bl-beeld--leeg { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; }
+@media (max-width: 599px) {
+  .bl-bericht { gap: .4rem; }
+  .bl-plaatje--icoon { padding: 5px; }
+  .bl-plaatje--foto, .bl-beeld .bl-beeld--leeg { width: 86px; height: 86px; }
+}

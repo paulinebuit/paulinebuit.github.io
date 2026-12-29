@@ -1,0 +1,228 @@
+/* ==========================================================================
+   Fantasiekaarten-pagina (gratis-fantasiekaarten/) — aanvulling op style.css
+   ========================================================================== */
+
+:root {
+  /* Kleuren van de kaarten zelf (randkleur) */
+  --fk-groen:      #8dc73f;
+  --fk-blauw:      #00aeef;
+  --fk-oranje:     #f38120;
+  --fk-roze:       #ed0090;
+  --fk-donkerblauw:#264190;
+  --fk-donkergroen:#016738;
+}
+
+/* --- Kop: de brede kopfoto, zo uitvergroot dat het woord "Fantasiekaarten" altijd
+   helemaal in beeld is (ook op een telefoon). Dezelfde foto vult de ruimte erachter. */
+.fk-hero {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: var(--hero-hoogte);
+  overflow: hidden;
+  background: #2b8ac4 url("../img/gratis-fantasiekaarten/fk-achtergrond.jpg") center / cover no-repeat;
+}
+.fk-hero h1 { margin: 0; }
+.fk-hero img {
+  position: absolute;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  width: 190%;            /* de letters beslaan ~48% van de foto: zo vullen ze ~90% van de breedte */
+  max-width: none;
+  /* zachte boven- en onderrand, zodat de foto overloopt in de achtergrond */
+  -webkit-mask-image: linear-gradient(transparent, #000 18%, #000 82%, transparent);
+          mask-image: linear-gradient(transparent, #000 18%, #000 82%, transparent);
+}
+@media (min-width: 1300px) { .fk-hero img { width: 2470px; } }
+@media (max-width: 640px) { .fk-hero { min-height: 200px; } }
+
+/* --- Twee stappen ----------------------------------------------------------- */
+.fk-stappen {
+  display: grid;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: stap;
+}
+@media (min-width: 600px) { .fk-stappen { grid-template-columns: 1fr 1fr; } }
+.fk-stappen li {
+  counter-increment: stap;
+  padding: 1rem 1.25rem 1rem 3.5rem;
+  position: relative;
+  background: var(--blauw-licht);
+  border-radius: var(--hoek);
+}
+.fk-stappen li::before {
+  content: counter(stap);
+  position: absolute;
+  left: 1rem; top: 1rem;
+  display: grid; place-items: center;
+  width: 1.8rem; height: 1.8rem;
+  border-radius: 50%;
+  background: var(--blauw-donker);
+  color: var(--wit);
+  font-weight: 700;
+}
+.fk-stappen strong { display: block; }
+
+/* intro: tekst links, twee stappen ernaast */
+.fk-intro { padding-block: clamp(2.5rem, 5vw, 3.5rem); }
+.fk-intro h2 { margin-top: 0; }
+@media (min-width: 900px) {
+  .fk-intro .container { display: grid; grid-template-columns: 1.25fr 2fr; gap: 2.5rem; align-items: center; }
+  .fk-intro .fk-stappen { margin: 0; }
+}
+
+/* --- Kies uit drie -------------------------------------------------------- */
+.fk3 { text-align: center; }
+.fk3 h2 { color: var(--wit); }
+.fk3__keuze {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+  gap: .5rem 1rem; margin: 0 0 2rem;
+}
+.fk3__keuze label { font-weight: 600; }
+.fk3 select, .fk-filters select {
+  font: inherit; font-size: .95rem;
+  padding: .5rem .75rem;
+  border: 1px solid var(--rand);
+  border-radius: var(--hoek-knop);
+  background: var(--wit); color: var(--tekst);
+}
+.fk3__kaarten {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+  max-width: 1000px;
+  margin: 0 auto 2rem;
+}
+@media (min-width: 600px) { .fk3__kaarten { grid-template-columns: repeat(3, 1fr); } }
+
+.fk3-kaart {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.414 / 1;
+  perspective: 1200px;
+  padding: 0; border: 0; background: none;
+  cursor: pointer;
+}
+.fk3-kaart__binnen {
+  display: block;
+  position: relative;
+  width: 100%; height: 100%;
+  transform-style: preserve-3d;
+  transition: transform .7s cubic-bezier(.3,.7,.3,1);
+}
+.fk3-kaart.is-om .fk3-kaart__binnen { transform: rotateY(180deg); }
+.fk3-kaart__achter, .fk3-kaart__voor {
+  display: block;
+  position: absolute; inset: 0;
+  -webkit-backface-visibility: hidden; backface-visibility: hidden;
+  border-radius: var(--hoek);
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgb(0 0 0 / .25);
+}
+/* achterkant: wit met de vier kleuren als rand */
+.fk3-kaart__achter {
+  display: grid; place-items: center; align-content: center; gap: .25rem;
+  background:
+    linear-gradient(var(--wit), var(--wit)) padding-box,
+    linear-gradient(90deg, var(--fk-groen) 0 25%, var(--fk-blauw) 25% 50%, var(--fk-oranje) 50% 75%, var(--fk-roze) 75%) border-box;
+  border: 12px solid transparent;
+  color: var(--boekblauw);
+  transition: transform .2s;
+}
+.fk3-kaart:hover .fk3-kaart__achter { transform: translateY(-4px); }
+.fk3-kaart__vraag { font-size: clamp(3rem, 8vw, 5rem); font-weight: 700; line-height: 1; }
+.fk3-kaart__tekst { font-size: .85rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--tekst-zacht); }
+.fk3-kaart__voor { transform: rotateY(180deg); background: var(--wit); }
+.fk3-kaart__voor img { width: 100%; height: 100%; object-fit: contain; }
+.fk3__knoppen { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
+
+/* volledig scherm (digibord) */
+.fk3:fullscreen { display: grid; align-content: center; padding: 3vh 4vw; background: var(--blauw-donker); }
+.fk3:fullscreen .fk3__kaarten { max-width: 92vw; }
+
+/* --- Kaartenmuur ------------------------------------------------------------ */
+.fk-filters {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.fk-filters__groep { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .5rem; }
+.fk-filters__kop {
+  width: 100%;
+  font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;   /* zelfde als H6 */
+  color: var(--tekst-zacht);
+}
+@media (min-width: 900px) { .fk-filters__kop { width: auto; min-width: 9.5rem; } }
+.fk-filters__kop--leeg { display: none; }
+@media (min-width: 900px) { .fk-filters__kop--leeg { display: block; } }
+.fk-chip {
+  display: inline-flex; align-items: center; gap: .45rem;
+  padding: .4rem .85rem;
+  border: 1px solid var(--rand);
+  border-radius: var(--hoek-knop);
+  background: var(--wit);
+  font: inherit; font-size: .9rem; color: var(--tekst);
+  cursor: pointer;
+}
+.fk-chip:hover { border-color: var(--blauw-donker); }
+.fk-chip[aria-pressed="true"] { background: var(--blauw-donker); border-color: var(--blauw-donker); color: var(--wit); }
+.stip { width: .7rem; height: .7rem; border-radius: 50%; background: var(--k, var(--rand)); flex: none; box-shadow: 0 0 0 2px var(--wit); }
+.fk-aantal { margin: 0 0 1rem; color: var(--tekst-zacht); font-size: .9rem; }
+
+.fk-tegel {
+  display: flex; flex-direction: column;
+  padding: 0; border: 0; text-align: left;
+  background: var(--wit);
+  border-radius: var(--hoek);
+  box-shadow: var(--schaduw);
+  overflow: hidden;
+  font: inherit; color: inherit;
+  cursor: zoom-in;
+  transition: box-shadow .2s, transform .2s;
+}
+.fk-tegel:hover { box-shadow: var(--schaduw-hover); transform: translateY(-3px); }
+.fk-tegel[hidden] { display: none; }
+.fk-tegel img { width: 100%; aspect-ratio: 1.414 / 1; object-fit: contain; background: #f3f6f8; }
+.fk-tegel__labels { display: flex; flex-wrap: wrap; gap: .35rem; padding: .75rem .9rem .9rem; }
+.fk-label { display: inline-flex; align-items: center; gap: .35rem; }
+.fk-meer { text-align: center; margin-top: 2rem; }
+
+/* --- Grote weergave -------------------------------------------------------- */
+.fk-groot {
+  width: min(96vw, 1100px);
+  max-height: 96vh;
+  padding: 0;
+  border: 0;
+  border-radius: var(--hoek);
+  box-shadow: 0 20px 60px rgb(0 0 0 / .35);
+}
+.fk-groot::backdrop { background: rgb(10 25 40 / .8); }
+.fk-groot img { width: 100%; max-height: 78vh; object-fit: contain; background: #f3f6f8; }
+.fk-groot__balk { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; padding: .9rem 1.1rem; }
+.fk-groot__knoppen { display: flex; flex-wrap: wrap; gap: .5rem; }
+.fk-groot__sluit {
+  position: absolute; top: .5rem; right: .5rem;
+  width: 2.5rem; height: 2.5rem;
+  border: 0; border-radius: 50%;
+  background: rgb(255 255 255 / .9); color: var(--tekst);
+  font-size: 1.4rem; line-height: 1; cursor: pointer;
+}
+.fk-groot .knop { padding: .55em 1em; font-size: .9rem; }
+
+/* --- Smaakt dit naar meer? ------------------------------------------------ */
+.cta p.fk-cta__knoppen { margin-bottom: 0; }
+.fk-cta__knoppen { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; max-width: none; }
+.fk-cta__knoppen .knop--rand { color: var(--wit); border-color: var(--wit); }
+
+/* verborgen is echt verborgen (ook bij knoppen, zoals 'Toon meer') */
+[hidden] { display: none !important; }
+
+/* kaarten niet via rechtermuisknop, slepen of lang drukken (telefoon) opslaan */
+.fk-tegel img, .fk-groot img, .fk3-kaart img {
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+  user-select: none;
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        fill-rule: evenodd;
+        stroke: #005d8d;
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: #c7e8f9;
+      }
+    </style>
+  </defs>
+  <g id="Cirkel">
+    <circle class="cls-2" cx="89.48" cy="90" r="80"/>
+  </g>
+  <g id="Iconen">
+    <g id="Begeleiden">
+      <path class="cls-1" d="M107.47,72.32v40.47c0,4-3.25,7.25-7.25,7.25h-32.87l-18.47,16.66-.02-16.66h-12.08c-4,0-7.25-3.25-7.25-7.25v-40.47c0-4,3.25-7.25,7.25-7.25h63.44c4,0,7.25,3.25,7.25,7.25Z"/>
+      <path class="cls-1" d="M138.92,43.3h-63.44c-4,0-7.25,3.25-7.25,7.25v14.52h31.99c4,0,7.25,3.25,7.25,7.25v25.95h.87l18.5,16.64v-16.64h12.08c4,0,7.25-3.25,7.25-7.25v-40.47c0-4-3.25-7.25-7.25-7.25Z"/>
+    </g>
+  </g>
+</svg>

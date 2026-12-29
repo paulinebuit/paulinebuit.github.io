@@ -1,0 +1,243 @@
+/* Pagina Open opdrachten — aanvulling op style.css
+   ========================================================================== */
+
+/* --- Herken je dit? (situaties die openklappen) --------------------------- */
+.situaties { display: grid; gap: 2rem; }
+@media (min-width: 900px) { .situaties { grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; } }
+.situaties__groep h6 { margin: 0 0 .75rem; }
+.situatie {
+  background: var(--wit);
+  border: 1px solid var(--rand);
+  border-radius: var(--hoek);
+  margin-bottom: .6rem;
+}
+.situatie summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: .9rem 1.1rem;
+  font-weight: 600; color: var(--tekst);
+  cursor: pointer; list-style: none;
+}
+.situatie summary::-webkit-details-marker { display: none; }
+.situatie summary::after {                 /* plusje dat een kruisje wordt */
+  content: "+"; flex: none;
+  width: 1.6rem; height: 1.6rem; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--blauw-licht); color: var(--blauw-donker);
+  font-size: 1.2rem; line-height: 1; transition: transform .2s;
+}
+.situatie[open] summary::after { transform: rotate(45deg); }
+.situatie summary:hover { color: var(--blauw-donker); }
+.situatie[open] { border-color: var(--blauw-donker); }
+.situatie > p, .situatie > div { margin: 0 1.1rem 1rem; }
+.voor-morgen {
+  padding: .9rem 1rem;
+  background: var(--blauw-licht);
+  border-radius: var(--hoek);
+}
+.voor-morgen strong { display: block; margin-bottom: .2rem; color: var(--blauw-donker); }
+.voor-morgen p { margin: 0; }
+.meer-weten { color: var(--tekst-zacht); }
+
+/* link 'Bekijk video 2' met afspeelrondje */
+.video-link { display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; color: var(--blauw-donker); text-decoration: none; }
+.video-link:hover { text-decoration: underline; }
+.video-link__speel {
+  width: 1.2rem; height: 1.2rem; border-radius: 50%; background: var(--blauw-donker); flex: none;
+  position: relative;
+}
+.video-link__speel::after {
+  content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-35%, -50%);
+  border-left: .42rem solid var(--wit); border-block: .26rem solid transparent;
+}
+
+/* Introductieles op donkerblauwe balk */
+.introductieles { display: grid; gap: 2rem; }
+@media (min-width: 700px) { .introductieles { grid-template-columns: 1fr 1.4fr; align-items: center; } }
+.introductieles h2 { margin-top: 0; }
+.introductieles .werk__beeld { border-radius: var(--hoek); }
+
+/* --- Wat zijn open opdrachten? ------------------------------------------- */
+/* kop over de hele breedte, inleiding eronder */
+.sectie__kop--breed { max-width: none; }
+.sectie__kop--breed h4 { max-width: 860px; margin-inline: auto; }
+/* twee kolommen: links uitleg + foto, rechts de rest en 'Waar wil je beginnen?' */
+.uitleg { display: grid; gap: 1.5rem 3rem; }
+@media (min-width: 900px) { .uitleg { grid-template-columns: 1fr 1fr; } }
+.uitleg__kolom { display: grid; gap: 1.5rem; align-content: start; }
+.uitleg__blok h3 { margin-top: 0; }
+.uitleg__blok > :last-child { margin-bottom: 0; }
+.uitleg__beeld { margin: 0; }
+.uitleg__beeld img { width: 100%; }   /* doorzichtige png: geen wit vlak of kader eromheen */
+.uitleg__beeld figcaption { margin-top: .6rem; font-size: .88rem; color: var(--tekst-zacht); }
+.knoppen { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
+.uitleg .knoppen { justify-content: flex-start; }
+.cta p.knoppen { max-width: none; }
+.knop--op-donker { color: var(--wit); border-color: var(--wit); }
+.knop--op-donker:hover { background: var(--wit); color: var(--blauw-donker); }
+
+/* --- Videoreeks ------------------------------------------------------------ */
+.videokaart {
+  display: flex; flex-direction: column;
+  background: var(--wit); border-radius: var(--hoek); box-shadow: var(--schaduw); overflow: hidden;
+  scroll-margin-top: 6rem;             /* zodat #video3 niet onder de menubalk valt */
+}
+.videokaart__beeld { position: relative; display: block; }
+.videokaart__beeld img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .3s; }
+.videokaart__beeld:hover img { transform: scale(1.03); }
+.videokaart__speel {                    /* rond afspeelknopje midden op het plaatje */
+  position: absolute; left: .9rem; top: .9rem;   /* linksboven: daar staat geen tekst op de plaatjes */
+  width: 3.4rem; height: 3.4rem; border-radius: 50%;
+  background: rgb(0 91 140 / .88); box-shadow: 0 4px 16px rgb(0 0 0 / .25);
+  transition: background .2s, scale .2s;
+}
+.videokaart__speel::after {
+  content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-35%, -50%);
+  border-left: .95rem solid var(--wit); border-block: .6rem solid transparent;
+}
+.videokaart__beeld:hover .videokaart__speel, .videokaart__beeld:focus-visible .videokaart__speel { background: var(--blauw-donker); scale: 1.08; }
+.videokaart__inhoud { padding: 1.1rem 1.25rem 1.4rem; }
+.videokaart__inhoud h3 { font-size: 1.1rem; margin: 0 0 .5rem; }
+.videokaart__inhoud p { font-size: .95rem; margin: 0 0 .6rem; }
+.videokaart__tip { color: var(--tekst-zacht); }
+.videokaart__lees { list-style: none; margin: 0; padding: 0; font-size: .92rem; }
+.videokaart__lees li { margin-top: .3rem; }
+.video-privacy { text-align: center; font-size: .85rem; color: var(--tekst-zacht); margin: 1.25rem 0 0; }
+/* Werkboek en praatplaat naast elkaar op donkere balk */
+.aan-de-slag { display: grid; gap: 2.5rem; }
+@media (min-width: 700px) { .aan-de-slag { grid-template-columns: 1fr 1fr; gap: 4rem; } }
+.aan-de-slag h3 { margin-top: 0; }
+
+/* video groot afspelen */
+.video-groot {
+  width: min(1000px, 94vw); padding: 0; border: 0; border-radius: var(--hoek);
+  background: #111; color: var(--wit); overflow: hidden;
+}
+.video-groot::backdrop { background: rgb(0 20 35 / .8); }
+.video-groot__balk { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .6rem .6rem .6rem 1rem; }
+.video-groot__titel { margin: 0; font-size: 1rem; color: var(--wit); }
+.video-groot__sluit {
+  width: 2.4rem; height: 2.4rem; border: 0; border-radius: 50%;
+  background: rgb(255 255 255 / .15); color: var(--wit); font-size: 1.4rem; line-height: 1; cursor: pointer;
+}
+.video-groot__sluit:hover { background: rgb(255 255 255 / .3); }
+.video-groot__scherm { aspect-ratio: 16 / 9; background: #000; }
+.video-groot__scherm iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+/* --- Boek ------------------------------------------------------------------ */
+.boek { display: grid; gap: 2rem; align-items: start; }
+@media (min-width: 800px) { .boek { grid-template-columns: 260px 1fr; gap: 3rem; } }
+.boek__omslag { width: 100%; max-width: 260px; border-radius: 3px; box-shadow: 0 10px 30px rgb(0 40 70 / .2); margin-inline: auto; }
+.boek h2 { margin-top: 0; }
+.boek__ondertitel { margin: -.4rem 0 .3rem; }   /* H4 (inleiding) direct onder de titel */
+.boek__meta { font-size: .9rem; color: var(--tekst-zacht); }
+.boek ul { padding-left: 1.2em; }
+.boek li { margin-bottom: .5em; }
+.boek li::marker { color: var(--blauw); }
+
+/* --- Materialen: hele tekst tonen ------------------------------------------ */
+.werk p.werk__vol { -webkit-line-clamp: none; display: block; overflow: visible; }
+.introductieles__beeld { width: 100%; filter: drop-shadow(0 8px 18px rgb(0 0 0 / .3)); }   /* doorzichtige png: schaduw volgt de vorm */
+
+
+/* --- Nieuwe opbouw (03-12): ingangen, boekbalk, situatiekaartjes, werkboek-band, videokolom --- */
+.sit-kaart {background: var(--wit); border: 1px solid var(--rand); border-radius: var(--hoek); padding: 1.1rem 1.25rem 1rem; margin-bottom: 1rem; }
+.sit-kaart h3 {font-size: 1.08rem; margin: 0 0 .7rem; }
+.sit-kaart .voor-morgen {margin: 0 0 .6rem; }
+.sit-kaart__herkenning p {margin: 0 0 .8rem; font-size: .97rem; }
+.sit-kaart__verder {display: flex; flex-wrap: wrap; align-items: flex-start; gap: .3rem 1.4rem; }
+.sit-kaart__verder .video-link, .sit-kaart__waarom summary {font-weight: 600; font-size: .9rem; color: var(--blauw-donker); }
+.sit-kaart__waarom {order: 0; }
+.sit-kaart__waarom[open] {order: 2; flex-basis: 100%; }
+.sit-kaart__waarom[open] .sit-kaart__icoon {background: var(--blauw); }
+.sit-kaart__verder .video-link {order: 1; text-decoration: none; }
+.sit-kaart__waarom summary {display: inline-flex; align-items: center; gap: .4rem; cursor: pointer; list-style: none; }
+.sit-kaart__waarom summary::-webkit-details-marker {display: none; }
+.sit-kaart__waarom summary::after {content: none; }
+.sit-kaart__icoon {width: 1.15rem; height: 1.15rem; border-radius: 50%; background: var(--blauw-donker); color: var(--wit); font-size: .72rem; display: grid; place-items: center; }
+.sit-kaart__waarom div p {font-size: .95rem; color: var(--tekst-zacht); margin: .6rem 0 0; }
+.werkboek-band {margin-top: 2rem; background: var(--blauw-licht); border-radius: var(--hoek); padding: 1.4rem 1.6rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
+.werkboek-band h3 {margin: 0 0 .3rem; }
+.werkboek-band p {margin: 0; max-width: 640px; }
+.ingangen {display: grid; gap: 1rem; }
+.ingang {display: block; background: var(--blauw-licht); border-radius: var(--hoek); padding: 1.3rem 1.5rem; color: var(--tekst); text-decoration: none; transition: background .2s; }
+a.ingang:hover {background: var(--blauw-tint); }
+.ingang__vraag {font-size: 1.15rem; font-weight: 600; line-height: 1.4; margin: 0 0 .5rem; color: var(--blauw-donker); }
+.ingang__naar {margin: 0; font-size: .95rem; color: var(--tekst-zacht); }
+.sit-kaart__video {margin: .6rem 0 0; font-size: .9rem; }
+.werkboek-band {margin: 0 0 2rem; }
+.boekbalk {padding-block: 2.5rem; }
+.boekbalk__binnen {display: flex; align-items: center; gap: 2rem; max-width: 860px; }
+.boekbalk__omslag {width: 110px; height: auto; border-radius: 3px; box-shadow: 0 8px 24px rgb(0 0 0 / .3); flex: none; }
+.boekbalk h3 {margin: 0 0 .4rem; }
+.boekbalk p {margin: 0 0 .9rem; }
+.boekbalk__knoppen {display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.4rem; margin: 0 !important; }
+.boekbalk__link {color: var(--wit); }
+.videos {row-gap: 0; }
+.videokolom {display: grid; grid-template-rows: subgrid; grid-row: span 2; padding-bottom: 1.6rem; }
+.videokolom__lees {padding: .8rem .25rem 0; }
+.videokolom__lees li {margin-top: .2rem; }
+@media (min-width: 760px) { .ingangen { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 599px) { .boekbalk__binnen { flex-direction: column; align-items: flex-start; gap: 1.2rem; } .boekbalk__omslag { width: 90px; } }
+
+/* Eén ding anders op donkere balk (03-12); voorbeelden vult maak_blog.py */
+.eda-balk { padding-block: 2.5rem; }
+.eda-balk__binnen { display: grid; grid-template-columns: 300px 1fr 260px; gap: 2.2rem; align-items: center; }
+.eda-balk__beeld { width: 100%; height: auto; border-radius: 3px; box-shadow: 0 8px 24px rgb(0 0 0 / .3); }
+.eda-balk h3 { margin: 0 0 .5rem; }
+.eda-balk p { margin: 0 0 1.1rem; }
+.eda-balk__vb h6 { margin: 0 0 .5rem; color: var(--wit); opacity: .8; }
+.eda-balk__vb ul { margin: 0 0 .7rem; padding-left: 1.1rem; }
+.eda-balk__vb li { margin-bottom: .3rem; }
+.eda-balk__vb a { color: var(--wit); }
+.eda-balk__alle { font-weight: 600; text-decoration: none; }
+@media (max-width: 899px) { .eda-balk__binnen { grid-template-columns: 220px 1fr; } .eda-balk__vb { grid-column: 1 / -1; } }
+@media (max-width: 599px) { .eda-balk__binnen { grid-template-columns: 1fr; gap: 1.4rem; } .eda-balk__beeld { max-width: 280px; } }
+
+/* Herken je dit? (13-12): titel + korte inleiding; uitleg, Voor morgen en video achter 'Waarom en wat doe je eraan?' */
+.sit-kaart__intro { margin: 0 0 .7rem; }
+.sit-kaart__waarom { display: block; }
+.sit-kaart__waarom summary { display: inline-flex; align-items: center; gap: .4rem; cursor: pointer; list-style: none; font-weight: 600; font-size: .9rem; color: var(--blauw-donker); }
+.sit-kaart__waarom summary::-webkit-details-marker { display: none; }
+.sit-kaart__pijl { width: .45rem; height: .45rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); position: relative; top: -2px; margin-left: .35rem; transition: transform .2s; }
+.sit-kaart__waarom[open] .sit-kaart__pijl { transform: rotate(-135deg); top: 2px; }
+.sit-kaart__meer { margin-top: .5rem; }
+.sit-kaart__meer p { font-size: .95rem; margin: .6rem 0 0; }
+.sit-kaart__meer .sit-kaart__gedachte { color: var(--tekst); }
+.sit-kaart__meer > p:not(.sit-kaart__gedachte):not(.meer-weten) { color: var(--tekst-zacht); }
+.sit-kaart__meer ul { margin: .5rem 0 0; padding-left: 1.2rem; font-size: .95rem; color: var(--tekst-zacht); }
+.sit-kaart__meer li { margin-bottom: .25rem; }
+.sit-kaart__meer .voor-morgen { margin: 1rem 0 .2rem; }
+.sit-kaart__meer .voor-morgen p { margin: 0; font-size: 1rem; color: var(--tekst); }
+.sit-kaart__meer .meer-weten { color: var(--tekst-zacht); font-size: .92rem; }
+.sit-kaart__meer .meer-weten a { color: var(--blauw-donker); }
+
+/* Kerndoelen-strook bij 'Gericht ruimte geven' (13-12) */
+.kerndoelen-strook { margin: 1.5rem 0; }
+.kerndoelen-strook__kader { aspect-ratio: 608 / 202; overflow: hidden; }  /* verbergt de copyrightregel onderaan het plaatje */
+.kerndoelen-strook__beeld { display: block; width: 100%; height: auto; }
+.kerndoelen-strook figcaption { margin-top: .6rem; font-size: .88rem; color: var(--tekst-zacht); }
+
+/* 13-12: Routes door het boek als twee tegels */
+.routes { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0 1.2rem; }
+.route { background: var(--wit); border-radius: var(--hoek); padding: 1.2rem 1.3rem; box-shadow: var(--schaduw); }
+.route p { margin: 0; font-size: .95rem; }
+.route .route__icoon { width: 28px; height: 28px; color: var(--blauw); display: block; margin-bottom: .6rem; }
+.route__kop { margin: 0; font-size: 1.1rem; font-weight: 600; color: var(--blauw-donker); }
+.route .route__deel { margin: 0 0 .6rem; color: var(--tekst-zacht); font-size: .9rem; }
+.routes__heen { display: flex; gap: .6rem; align-items: center; }
+.routes__heen .route__icoon { width: 22px; height: 22px; color: var(--blauw); flex: none; }
+@media (max-width: 700px) { .routes { grid-template-columns: 1fr; } }
+
+/* 19-12: werkblad tijdelijk weg; blogicoon Eén ding anders in de balk */
+.eda-balk__beeld--icoon { width: 160px; justify-self: center; box-shadow: none; border-radius: 0; }
+
+/* 19-12: boekbalk en balk Eén ding anders gelijk: plaatje links in een kolom van 120px, tekst op dezelfde lijn */
+.boekbalk__binnen { display: grid; grid-template-columns: 120px minmax(0, 640px); gap: 2.2rem; align-items: center; max-width: calc(var(--breedte) + 2 * var(--rand-zijkant)); }
+.boekbalk__omslag { width: 120px; }
+.eda-balk__binnen { grid-template-columns: 120px 1fr 260px; }
+.eda-balk__beeld--icoon { width: 120px; justify-self: start; }
+@media (max-width: 899px) { .eda-balk__binnen { grid-template-columns: 120px 1fr; } }
+@media (max-width: 599px) {
+  .boekbalk__binnen, .eda-balk__binnen { grid-template-columns: 1fr; gap: 1.2rem; }
+  .boekbalk__omslag, .eda-balk__beeld--icoon { width: 90px; }
+}

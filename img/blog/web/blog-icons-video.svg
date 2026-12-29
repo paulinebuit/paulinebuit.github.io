@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill: none;
+      }
+
+      .cls-5, .cls-2, .cls-3, .cls-4 {
+        stroke-width: 2px;
+      }
+
+      .cls-5, .cls-3, .cls-4 {
+        stroke: #005d8d;
+      }
+
+      .cls-5, .cls-6 {
+        fill: #005d8d;
+      }
+
+      .cls-5, .cls-4 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        stroke: #fff;
+      }
+
+      .cls-2, .cls-3 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-7 {
+        fill: #c7e8f9;
+      }
+    </style>
+  </defs>
+  <g id="Cirkel">
+    <circle class="cls-7" cx="89.48" cy="90" r="80"/>
+  </g>
+  <g id="Iconen">
+    <rect class="cls-4" x="29.61" y="48.25" width="121.13" height="86.13" rx="6" ry="6"/>
+    <polygon class="cls-6" points="96.61 92.05 86.96 86.47 86.96 97.62 96.61 92.05"/>
+    <line class="cls-1" x1="29.73" y1="129.59" x2="29.73" y2="129.59"/>
+    <line class="cls-4" x1="29.73" y1="126.31" x2="150.74" y2="126.31"/>
+    <line class="cls-3" x1="33.91" y1="130.28" x2="146.53" y2="130.28"/>
+    <line class="cls-2" x1="58.11" y1="130.28" x2="146.53" y2="130.28"/>
+    <circle class="cls-5" cx="57.38" cy="130.28" r="1.36"/>
+  </g>
+</svg>

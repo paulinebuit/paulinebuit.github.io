@@ -1,0 +1,64 @@
+/* Pagina's van de stappenplannen (werkstuk, spreekbeurt, boekenbeurt) — aanvulling op style.css */
+
+/* hero: grote regel zonder h1 (de h1 is de titel van het stappenplan, belangrijk voor Google) */
+.hero__kop { font-size: clamp(2rem, 4.8vw, 2.8rem); font-weight: 500; line-height: 1.15; letter-spacing: -.01em; margin: 0 0 .5em; }
+.hero p.hero__kop { font-size: clamp(2rem, 4.8vw, 2.8rem); margin-bottom: .3em; }
+
+/* bovenste blok: tekst links, groot stappenplan rechts */
+.hm-kop__raster { display: grid; gap: 2rem 3.5rem; align-items: start; }
+@media (min-width: 900px) { .hm-kop__raster { grid-template-columns: 5fr 6fr; } }
+.hm-kop h1 { margin-top: 0; }
+.hm-kop h4 { margin: 0 0 1.25rem; }
+.hm-vragen { padding-left: 1.2em; margin: 0 0 1.5rem; }
+.hm-vragen li { margin-bottom: .3em; }
+.hm-vragen li::marker { color: var(--blauw); }
+.hm-kop__beeld { display: block; margin-top: .4rem; }
+.hm-plaat { width: 100%; height: auto; border-radius: var(--hoek); box-shadow: var(--schaduw); transition: box-shadow .2s; }
+.hm-kop__beeld:hover .hm-plaat { box-shadow: var(--schaduw-hover); }
+
+/* varianten: uitleg in het eerste vak, tegels ernaast (zoals op de materialenpagina) */
+.hm-varianten { margin-top: 3.5rem; }
+.raster__intro { padding: .25rem .25rem 0 0; }
+.raster__intro h3 { margin-top: 0; }
+
+/* balk Gebruik hulpmiddel en beoordeling altijd samen: compacter, tekst links uitgelijnd */
+.hm-balk { padding-block: calc(var(--ruimte) * .6); }
+.hm-samen { display: grid; gap: 1.5rem 3.5rem; align-items: start; }
+@media (min-width: 900px) { .hm-samen { grid-template-columns: 1fr 1fr; } }
+.hm-samen h2 { margin-top: 0; }
+.hm-samen__kop { grid-column: 1 / -1; margin-bottom: 0; }   /* kop over de hele breedte, daaronder links de punten met icoontjes, rechts de beoordelingsversies */
+.hm-samen > div > p:first-child { margin-top: 0; }
+.hm-lijst { padding-left: 1.2em; margin-bottom: 0; }
+.hm-lijst li::marker { color: var(--blauw); }
+
+/* lijst met ronde donkerblauwe icoontjes (zelfde als op de materialenpagina) */
+.checklijst { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+.checklijst li { display: flex; gap: .8rem; align-items: flex-start; }
+.check__icoon {
+  flex: none; display: grid; place-items: center;
+  width: 2rem; height: 2rem; border-radius: 50%;
+  background: var(--blauw-donker); color: var(--wit);
+}
+.check__icoon svg { width: 1.05rem; height: 1.05rem; }
+
+/* onderaan: licentie en op maat, klein en compact */
+.hm-onder { padding-block: calc(var(--ruimte) * .6); }
+.hm-info { display: grid; gap: 1rem 3.5rem; font-size: .9rem; color: var(--tekst-zacht); }
+@media (min-width: 900px) { .hm-info { grid-template-columns: 1fr 1fr; } }
+.hm-info h5 { margin: 0 0 .3em; }
+.hm-info p { margin: 0; }
+.hm-cc { vertical-align: middle; }
+.hm-cc--tekst { display: inline-block; padding: .05em .45em; border: 1px solid currentColor; border-radius: var(--hoek-knop); font-size: .75rem; font-weight: 600; }
+.hm-alle { text-align: center; margin: 2rem 0 0; }
+
+/* boekenbeurt: twee tekstblokken onder het stappenplan (Voorbereiding, Drie varianten) */
+.hm-tekst { display: grid; gap: 1.5rem 3.5rem; margin-top: 3.5rem; }
+@media (min-width: 900px) { .hm-tekst { grid-template-columns: 1fr 1fr; } }
+.hm-tekst h3 { margin-top: 0; }
+
+/* boekenbeurt: balk Wel of niet beoordelen? in één kolom; formulieren als kleine tekstlinks onder optie 2 */
+.hm-een > * { max-width: 860px; }   /* links uitgelijnd zoals de rest, regels niet te lang */
+.hm-een h2 { margin-top: 0; }
+.hm-formulieren { display: flex; gap: 1rem; align-items: flex-start; margin: 1rem 0 0 2.8rem; font-size: .9rem; color: var(--tekst-zacht); }
+.hm-formulieren .hm-formulier { flex: none; width: 80px; max-width: none; margin: 0; }
+.hm-formulieren p { margin: 0 0 .5rem; }

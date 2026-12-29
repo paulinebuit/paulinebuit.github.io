@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio – Pauline Buit</title>
+  <meta name="description" content="Educatief materiaal, teksten en illustraties van Pauline Buit voor uitgevers, scholen en organisaties.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
+  <link rel="icon" href="../favicon.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+</head>
+<body>
+  <a class="skiplink" href="#inhoud">Naar de inhoud</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="../index.html">
+        <img class="logo__foto" src="../img/algemeen/pauline-avatar.jpg" alt="">
+        <span class="logo__tekst">
+          <span class="logo__naam">Pauline Buit</span>
+          <span class="logo__ondertitel">Onderwijskundige en educatief auteur</span>
+        </span>
+      </a>
+      <nav class="hoofdmenu" aria-label="Hoofdmenu">
+        <ul>
+          <li><a href="../open-opdrachten/">open opdrachten</a></li>
+          <li><a href="../portfolio/" aria-current="page">portfolio</a></li>
+          <li><a href="../materialen/">materialen</a></li>
+          <li><a href="../blog/">blog</a></li>
+          <li><a href="../over-mij/">over mij</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+    <main id="inhoud">
+    <section class="hero" style="background-image: url('../img/portfolio/portfolio-kop.jpg')">
+      <div class="container">
+        <div class="hero__tekst">
+          <h1>Portfolio</h1>
+          <p>Een selectie van werk<br>dat ik maakte voor uitgevers,<br>scholen en organisaties</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sectie">
+      <div class="container">
+
+        <!-- FILTERS: werken met js/filter.js. Een filter heeft een eigen adres, bijv. portfolio.html#tekst -->
+        <ul class="filters">
+          <li><button type="button" data-filter="alles" aria-pressed="true">Alles</button></li>
+          <li><button type="button" data-filter="educatief" aria-pressed="false">Educatief materiaal</button></li>
+          <li><button type="button" data-filter="tekst" aria-pressed="false">Tekst &amp; vormgeving</button></li>
+          <li><button type="button" data-filter="illustraties" aria-pressed="false">Illustraties &amp; visualisaties</button></li>
+        </ul>
+
+        <!-- TEGELS: nieuwste bovenaan. Per tegel in data-categorie één of meer van:
+             educatief · tekst · illustraties  (gescheiden door een spatie) -->
+        <div class="raster">
+          <article class="werk" data-categorie="educatief" data-nr="1">
+            <img class="werk__beeld" src="../img/portfolio/web/praatplaat-stem-van-de-jongerern.jpg" alt="Praatplaat vol uitspraken van jongeren en vragen voor het gesprek in de klas" loading="lazy" width="800" height="566">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.stichtingdewelle.nl/">Stichting De Welle</a></span>
+              <h3>Praatplaat en les bij de documentaire Stem van de Jongeren</h3>
+              <p>Tien Twentse jongeren vertellen hun verhaal. Met de praatplaat en de les gaan leerlingen daarover met elkaar in gesprek.</p>
+              <a class="werk__link" href="https://www.stichtingdewelle.nl/stemvandejongeren/">Gratis lesmateriaal bekijken <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="2">
+            <img class="werk__beeld werk__beeld--boven" src="../img/portfolio/web/mooiermens-app.jpg" alt="Startpagina van MooierMens.app met een groep lachende jongeren" loading="lazy" width="659" height="800">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.futureliferesearch.com/">FutureLifeResearch</a></span>
+              <h3>FutureLifeResearch</h3>
+              <p>Ik ontwikkel modules voor interactief microleren en e-changing voor o.a. MooierMens.app, Leerbaas.app en de BHV-held.</p>
+              <p class="werk__links"><a class="werk__link" href="https://www.mooiermens.app/">MooierMens.app <span aria-hidden="true">&#8599;</span></a> <a class="werk__link" href="https://www.leerbaas.app/">Leerbaas.app <span aria-hidden="true">&#8599;</span></a> <a class="werk__link" href="https://www.bhvheld.nl/">BHV-held <span aria-hidden="true">&#8599;</span></a></p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="3">
+            <img class="werk__beeld werk__beeld--boven" src="../img/portfolio/web/gastlessen-huidverzorging.jpg" alt="Webpagina van de organisatie EdulinQ waar vrijwilligers zich kunnen aanmelden om de gastles te geven" loading="lazy" width="800" height="566">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.onderwijstuin.nl/">Onderwijstuin</a></span>
+              <h3>Gastlessen Huidverzorging</h3>
+              <p>Voor <a href="https://edulinqgastlessen.nl/">EdulinQ</a> maakte ik samen met Onderwijstuin een les waarin leerlingen leren hoe hun huid werkt en wat wel en niet helpt bij acne.</p>
+              <a class="werk__link" href="https://edulinqgastlessen.nl/gastles/houd-je-huid-gezond/">Gratis gastles bekijken <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst" data-nr="4">
+            <img class="werk__beeld" src="../img/portfolio/web/factsheet-psychisch-lijden.jpg" alt="Factsheet ‘Maak psychisch lijden bespreekbaar’ met tips en een tekening van een jongere onder een lamp" loading="lazy" width="800" height="566">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.onderwijstuin.nl/">Onderwijstuin</a></span>
+              <h3>Factsheet bij NPO Doc Milou’s strijd gaat door</h3>
+              <p>De factsheet ondersteunt bij signaleren en bespreekbaar maken van psychische problemen en is gemaakt voor een nagesprek met zorgprofessionals bij de <a href="https://www.npodoc.nl/documentaires/2025/10/milous-strijd-gaat-door.html">documentaire</a>.</p>
+              <a class="werk__link" href="https://www.onderwijstuin.nl/wp-content/uploads/mentalegezondheid/Facts%20en%20Tips%20psychisch%20lijden.pdf">Gratis lesmateriaal bekijken <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="5">
+            <img class="werk__beeld" src="../img/portfolio/web/lespakket-mentale-gezondheid.jpg" alt="Voorkant van les 2 ‘Als het een keer niet oké is?’ met een getekend figuurtje in een groen kruis" loading="lazy" width="800" height="566">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.onderwijstuin.nl/">Onderwijstuin</a></span>
+              <h3>Lespakket Mentale gezondheid</h3>
+              <p>Samen met het team van Onderwijstuin maakte ik zes instructielessen over mentale gezondheid met vier verwerkingslessen bij een praatplaat.</p>
+              <a class="werk__link" href="https://www.onderwijstuin.nl/lessenserie-mentale-gezondheid/">Gratis lesmateriaal bekijken <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="6">
+            <img class="werk__beeld werk__beeld--logo" src="../img/portfolio/web/logo-anemochorie.jpg" alt="Logo van Anemochorie: een paardenbloem waarvan de zaadjes wegwaaien" loading="lazy" width="800" height="525">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://anemochorie.nl/">Elske Oost</a></span>
+              <h3>Logo Anemochorie</h3>
+              <p>Een logo met wegwaaiende zaadjes van een paardenbloem en een visitekaartje in dezelfde stijl.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="7">
+            <img class="werk__beeld werk__beeld--links" src="../img/portfolio/web/lespakket-minder-hondenbeten.jpg" alt="Voorpagina van het lespakket ‘Hondentaal begrijpen’ met daaronder verschillende honden" loading="lazy" width="800" height="423">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.onderwijstuin.nl/">Onderwijstuin</a></span>
+              <h3>Lespakket Minder Hondenbeten</h3>
+              <p>Voor het <a href="https://www.licg.nl/">Landelijk InformatieCentrum Gezelschapsdieren</a> maakte ik samen met Onderwijstuin een lessenserie over bewust omgaan met honden om zo hondenbeten te voorkomen.</p>
+              <a class="werk__link" href="https://www.onderwijstuin.nl/lespakket-minder-hondenbeten-licg/">Gratis lesmateriaal bekijken <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="8">
+            <img class="werk__beeld" src="../img/portfolio/web/uitsluiting-in-de-oorlog.jpg" alt="Informatieve placemat over uitsluiting in de oorlog met een oude foto van een bus" loading="lazy" width="800" height="569">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.onderwijstuin.nl/">Onderwijstuin</a></span>
+              <h3>Lespakket Uitsluiting</h3>
+              <p>Ik schreef een basisles, twee verdiepingslessen bij een informatieve praatplaat naar aanleiding van de documentaire <a href="https://vimeo.com/869438792">Broertje is verdwaald</a> en een verwerking over uitsluiting toen en nu.</p>
+              <a class="werk__link" href="https://www.onderwijstuin.nl/lespakket-uitsluiting-broertje-is-verdwaald/">Gratis lesmateriaal bekijken <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="9">
+            <img class="werk__beeld werk__beeld--logo" src="../img/portfolio/web/logo-visie-psychologie.jpg" alt="Logo van Visie, praktijk voor psychologie: een boom die uit verschillende delen bestaat" loading="lazy" width="800" height="357">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://visie-psychologie.nl/">Visie</a></span>
+              <h3>Logo Visie</h3>
+              <p>In de praktijk van Visie speelt de natuur, buiten zijn en beweging een belangrijke rol. De parten staan voor diversiteit en de verschillende partners.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="10">
+            <img class="werk__beeld" src="../img/portfolio/web/themas-koalah.jpg" alt="Zes groene lijntekeningen bij de thema’s veilige omgeving, gezonde omgeving, kind volgend, sociale ontwikkeling, oudercontact en protocollen" loading="lazy" width="800" height="382">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Koalah</span>
+              <h3>Visualisatie thema’s</h3>
+              <p>Voor de handzame interactieve beleidsstukken heb ik bij elk thema een beeld gemaakt.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst illustraties" data-nr="11">
+            <img class="werk__beeld werk__beeld--links" src="../img/portfolio/web/startbord-zandweteringspark.jpg" alt="Startbord met een plattegrond van de drie beweegroutes in het Zandweteringpark in Deventer" loading="lazy" width="800" height="435">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.facebook.com/StichtingVrijDeventer/">Stichting Vrij Deventer</a></span>
+              <h3>Startbord Zandweteringpark</h3>
+              <p>Het startbord voor de drie beweegroutes in het Zandweteringpark in Deventer. Klaar voor wat beweging?</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="12">
+            <img class="werk__beeld werk__beeld--boven" src="../img/portfolio/web/plein-junior-boeken.jpg" alt="Vier lesboeken van Plein Junior, één per leerjaar, met kinderen op de voorkant" loading="lazy" width="800" height="373">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.noordhoff.nl/">Noordhoff</a></span>
+              <h3>Plein Junior</h3>
+              <p>Als conceptauteur dacht ik mee over deze methode, vooral over de Pleinopdracht: de open opdracht die elk thema afsluit.</p>
+              <a class="werk__link" href="https://www.noordhoff.nl/basisonderwijs/wereldorientatie/plein-junior">Naar het product <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="13">
+            <img class="werk__beeld werk__beeld--logo" src="../img/portfolio/web/softcover-bab-1vmbo-thv.jpg" alt="Voorkant van het lesboek Bijbel als Basis voor leerjaar 1 met een jongen voor een kleurrijke muurschildering" loading="lazy" width="800" height="800">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.thiememeulenhoff.nl/">ThiemeMeulenhoff</a></span>
+              <h3>Bijbel als Basis</h3>
+              <p>Als auteur schreef ik mee aan Bijbel als Basis, de methode voor levensbeschouwing in het voortgezet onderwijs. Leerlingen ontdekken wat de boodschap van de Bijbel voor hen kan betekenen.</p>
+              <a class="werk__link" href="https://www.thiememeulenhoff.nl/voortgezet-onderwijs/levensbeschouwing-en-religies/bijbel-als-basis">Naar het product <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="14">
+            <img class="werk__beeld" src="../img/portfolio/web/visualisatie-contextuele-benadering.jpg" alt="Cirkelvormige tekening van de werkelijke ontmoeting tussen leerkracht, ouders en kind, met begrippen als vakbekwaam, integriteit en acceptatie" loading="lazy" width="800" height="800">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.linkedin.com/in/gretha-huinink-snippe-049958112/">Gretha Connect</a></span>
+              <h3>Visualisatie contextuele benadering</h3>
+              <p>De visualisatie van Gretha laat zien hoe professionals in het onderwijs voor de ontwikkelkansen van het kind werken aan een vertrouwensrelatie met ouders.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst" data-nr="15">
+            <img class="werk__beeld" src="../img/portfolio/web/visitekaartje-natuurcoaching-vervaagd.jpg" alt="Kleurrijk visitekaartje met de tekst ‘uit je hoofd naar je hart en voeten’ en een lieveheersbeestje onder een vergrootglas" loading="lazy" width="800" height="518">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.daniellelangendijk.nl/">Daniëlle Langendijk</a></span>
+              <h3>Visitekaartje</h3>
+              <p>Voor Daniëlle maakte ik een vrolijk visitekaartje voor kindercoaching in de natuur.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="16">
+            <img class="werk__beeld" src="../img/portfolio/web/livestandpunt-leerkuil.jpg" alt="Lijntekening van de leerkuil: poppetjes glijden erin, klimmen eruit en juichen bovenaan" loading="lazy" width="800" height="444">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://livecloud.online/nl">LiveCloud.online</a></span>
+              <h3>Tekeningen LiveCloud</h3>
+              <p>Ik maakte tekeningen voor de nieuwe tools om in een les of bijeenkomst snel standpunten te kunnen inventariseren.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="17">
+            <img class="werk__beeld" src="../img/portfolio/web/visieposters-aquamarijn.jpg" alt="Vier posters die samen één landschap vormen en de visie van de school verbeelden" loading="lazy" width="800" height="255">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.kindcentrumaquamarijn.nl/">Kindcentrum Aquamarijn</a></span>
+              <h3>Visieposters</h3>
+              <p>Een serie posters voor in de hal van de school. Ze verbeelden de visie van de school in een landschap met kenmerkende gebouwen. It takes a village to raise a child!</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst illustraties" data-nr="18">
+            <img class="werk__beeld" src="../img/portfolio/web/flyer-deventer-geeft-warmte.jpg" alt="Flyer en poster met getekende wanten, sjaals en een rood hart" loading="lazy" width="800" height="600">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.meestergeertshuis.nl/">Meester Geertshuis</a></span>
+              <h3>Flyer Deventer geeft warmte</h3>
+              <p>Voor de actie ‘Deventer geeft warmte’ maakte ik voor het Meester Geertshuis een poster en een flyer.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="19">
+            <img class="werk__beeld" src="../img/portfolio/web/buitenkalender-bongerd.jpg" alt="Moestuinkalender met per seizoen en per groep wat er in de tuin te doen is" loading="lazy" width="800" height="566">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.kcdebongerd.nl/">Kindcentrum De Bongerd</a></span>
+              <h3>Buitenkalender</h3>
+              <p>Een buitenkalender voor het werk in de moestuin van de school in twee varianten: een overzicht voor medewerkers en een poster voor in elk lokaal.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="20">
+            <img class="werk__beeld" src="../img/portfolio/web/beweegroute-voorbeeldoefening.jpg" alt="Zes voorbeeldoefeningen: een groene poppetjes doen een beweegactiviteit voor zoals een wisselsprong" loading="lazy" width="800" height="574">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.facebook.com/StichtingVrijDeventer/">Stichting Vrij Deventer</a></span>
+              <h3>Beweegroute oefeningen</h3>
+              <p>Oefeningen voor de beweegroutes, van eenvoudig tot intensief. Met de inmiddels ruim 160 oefeningen maakt elke trainer of therapeut overal een route in de openbare ruimte.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst" data-nr="21">
+            <img class="werk__beeld" src="../img/portfolio/web/schoolgids-guidodebres.jpg" alt="Opengeslagen schoolgids met kleurrijke pagina’s en foto’s" loading="lazy" width="800" height="534">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.gdbres.nl/">Basisschool Guido de Brès</a></span>
+              <h3>Schoolgids</h3>
+              <p>Voor de basisschool maakte ik een kleurrijke schoolgids rond de kernwaarden met uitnodigende teksten voor (nieuwe) ouders.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst" data-nr="22">
+            <img class="werk__beeld" src="../img/portfolio/web/schoolgids-morgenster.jpg" alt="Stapeltje schoolgidsen met lachende kinderen op de voorkant" loading="lazy" width="800" height="534">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.gbsmorgenster.nl/">Basisschool De Morgenster</a></span>
+              <h3>Schoolgids</h3>
+              <p>Samen met het team herschreef ik de schoolgids van De Morgenster. De kernwaarden van de scholengroep Hannah vormen de rode draad.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst" data-nr="23">
+            <img class="werk__beeld" src="../img/portfolio/web/schoolgids-bron-fontein.jpg" alt="Opengeslagen schoolgids met foto’s van kinderen en korte stukjes tekst" loading="lazy" width="800" height="534">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.gbsdebron.nl/">Basisschool De Fontein en De Bron</a></span>
+              <h3>Schoolgids</h3>
+              <p>Voor de samenwerkende scholen De Fontein en de Bron maakte ik in samenspraak met de directeuren een informatieve gids voor ouders.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="24">
+            <img class="werk__beeld" src="../img/portfolio/web/ai-generated-photo-whiteboard.jpg" alt="Whiteboard met de praatplaat ‘Samenwerken aan duurzame kinderopvang’ en de silhouetten van twee medewerkers ervoor" loading="lazy" width="800" height="534">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.koalah.nl/">Koalah</a></span>
+              <h3>Praatplaat</h3>
+              <p>Samen met het team van Koalah maakte ik de praatplaat ‘Samenwerken aan duurzame kinderopvang’ om continu het beleid in de aandacht te houden.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst" data-nr="25">
+            <img class="werk__beeld" src="../img/portfolio/web/schoolgids-mijnpleinschool-wijhe.jpg" alt="Opengeslagen schoolgids met een getekend kind en een kleurige cirkel" loading="lazy" width="800" height="534">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.mijnpleinschoolwijhe.nl/">MijnPleinschool</a></span>
+              <h3>Schoolgids MijnPleinschool</h3>
+              <p>Samen met de directie van MijnPleinschool en Jolanda van der Marel maakte ik een nieuwe gids voor de fusieschool.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst illustraties" data-nr="26">
+            <img class="werk__beeld" src="../img/portfolio/web/infographic-pleinparcours.jpg" alt="Infographic met sportende poppetjes en de voordelen van beweegoefeningen op het schoolplein" loading="lazy" width="800" height="1131">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.ruimtemakers.org/">Ruimtemakers</a></span>
+              <h3>PleinParcours</h3>
+              <p>Met PleinParcours stimuleer je beweging en ontwikkeling van kinderen op een natuurlijke manier. Ik dacht mee over de naam en maakte het logo en flyer.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="27">
+            <img class="werk__beeld werk__beeld--links" src="../img/portfolio/web/informatiebord-vogelnesten-in-een-hol-of-kast.jpg" alt="Informatiebord met foto’s van vogels en tekeningen van nestkasten" loading="lazy" width="800" height="429">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.facebook.com/StichtingVrijDeventer/">Stichting Vrij Deventer</a></span>
+              <h3>Informatiebord</h3>
+              <p>Langs een van de beweegroutes in Diepenveen heeft een vogelwerkgroep nestkasten gehangen. Het informatiebord vertelt meer over de vogels en nesten. Nog meer reden om naar buiten te gaan!</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="28">
+            <img class="werk__beeld" src="../img/portfolio/web/eleos-infographic-levenslooplvb.jpg" alt="Infographic met de zorgvisie van Eleos voor mensen met een licht verstandelijke beperking en/of psychiatrische hulpvraag" loading="lazy" width="800" height="571">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Eleos</span>
+              <h3>Infographic</h3>
+              <p>In de infographic heb ik de zorgvisie uitgewerkt die Eleos heeft voor mensen met een licht verstandelijke beperking.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="29">
+            <img class="werk__beeld" src="../img/portfolio/web/licg-huisdieren.jpg" alt="Voorkant van de lessenserie met een kat, konijn, hamster, vis, parkiet en hond" loading="lazy" width="800" height="450">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.onderwijstuin.nl/">Onderwijstuin</a></span>
+              <h3>Lessenserie Huisdieren</h3>
+              <p>Voor het Landelijk InformatieCentrum Gezelschapsdieren maakte ik samen met Onderwijstuin een lessenserie over omgaan met huisdieren.</p>
+              <a class="werk__link" href="https://www.onderwijstuin.nl/lessenserie-huisdieren-licg/">Gratis lesmateriaal bekijken <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="30">
+            <img class="werk__beeld" src="../img/portfolio/web/praatplaat-boss.jpg" alt="Praatplaat met kaartjes van een wijk in lagen en foto’s van speelplekken" loading="lazy" width="800" height="566">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Ruimtemakers</span>
+              <h3>Praatplaat BOSS</h3>
+              <p>Met de praatplaat leggen de speelruimtespecialisten uit hoe een wijk, gemeente of stad zo ingericht kan worden dat er overal en voor iedereen genoeg ruimte is voor Bewegen Ontmoeten Spelen Sporten.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst" data-nr="31">
+            <img class="werk__beeld" src="../img/portfolio/web/kansrijke-start-taalontwikkeling.jpg" alt="Overzicht van het aanbod voor taalontwikkeling in Zutphen en omgeving met tekeningen en logo’s van de organisaties" loading="lazy" width="800" height="566">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Graafschap Bibliotheken, Yunio en Home-Start Zutphen</span>
+              <h3>Aanbod Taalontwikkeling</h3>
+              <p>Een overzicht van het aanbod voor taalontwikkeling in Zutphen en omgeving. Professionals kunnen in een gesprek met ouders het aanbod laten zien en ouders helpen bij het eerste contact.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="32">
+            <img class="werk__beeld" src="../img/portfolio/web/velco-blussen.jpg" alt="Rijen pictogrammen die stap voor stap laten zien hoe een brand groeit en hoe de rook zich verspreidt" loading="lazy" width="800" height="566">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Velco Brandveiligheid</span>
+              <h3>Illustraties Brand en rook</h3>
+              <p>Voor Velco Academy maakte ik ondersteunende tekeningen om te leren over brand en rook.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst" data-nr="33">
+            <img class="werk__beeld werk__beeld--links" src="../img/portfolio/web/startbord-montferland.jpg" alt="Startbord met een plattegrond van ’s-Heerenberg en mensen die oefeningen doen" loading="lazy" width="800" height="429">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.ruimtemakers.org/">Ruimtemakers</a></span>
+              <h3>Startbord Montferland</h3>
+              <p>Zin in wat beweging? Ook in Montferland kun je aan de slag. Kies één van de twee beweegroutes!</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst illustraties" data-nr="34">
+            <img class="werk__beeld" src="../img/portfolio/web/schoolgids-pjschool.jpg" alt="Opengeslagen schoolgids met een getekende boom en kinderen op het klimrek" loading="lazy" width="800" height="533">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://ckcguldenbodem.nl/">Gulden Bodem (voorheen PJ-school)</a></span>
+              <h3>Schoolgids</h3>
+              <p>Voor de PJ-school herschreef ik de bestaande schoolgids met duidelijke uitleg van de kernwaarden en waar het onderwijs op deze school voor staat.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst" data-nr="35">
+            <img class="werk__beeld werk__beeld--links" src="../img/portfolio/web/startbord-spijk.jpg" alt="Startbord met een plattegrond van Spijk, vier gekleurde routes en sporters in rondjes" loading="lazy" width="800" height="647">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.ruimtemakers.org/">Ruimtemakers</a></span>
+              <h3>Startbord Spijk</h3>
+              <p>Zoek dit bord eens op, midden in Spijk, en kies één van de vier nieuwe beweegroutes! Ga lekker aan de slag met de beweegoefeningen op de route die bij jou past.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="36">
+            <img class="werk__beeld" src="../img/portfolio/web/marine-voorkant.jpg" alt="Placemat ‘Veiligheid op zee’ met foto’s van marineschepen en een onderzeeboot" loading="lazy" width="800" height="569">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.onderwijstuin.nl/">Onderwijstuin</a></span>
+              <h3>Informatieve placemat Marine</h3>
+              <p>Ontdek met de informatieve placemat hoe de <a href="https://www.defensie.nl/organisatie/marine">Koninklijke Marine</a> met de vloot zorgt voor veiligheid op zee. Wist je dat de marine allerlei verschillende schepen heeft?</p>
+              <a class="werk__link" href="https://www.onderwijstuin.nl/informatieve-placemats-koninklijke-marine/">Gratis lesmateriaal bekijken <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="37">
+            <img class="werk__beeld werk__beeld--boven" src="../img/portfolio/web/koalah-ansichtkaart-3jaar.jpg" alt="Een grote drie met daarin een koala met een feesthoedje en ernaast cadeautjes" loading="lazy" width="200" height="283">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Koalah</span>
+              <h3>Ansichtkaarten</h3>
+              <p>De peuters die bij een kinderopvang van Stichting Koalah komen spelen of jarig zijn, krijgen een leuke ansichtkaart!</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst illustraties" data-nr="38">
+            <img class="werk__beeld" src="../img/portfolio/web/kernwaarden-koalah-kort.jpg" alt="A4 met vier kernwaarden, elk met een groene tekening en korte uitleg" loading="lazy" width="800" height="566">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Koalah</span>
+              <h3>Visualisatie kernwaarden</h3>
+              <p>Het A4-tje met de kernwaarden, beelden en korte uitleg ondersteunt de pedagogisch medewerkers bij de toepassing van de kernwaarden in de dagelijkse praktijk.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst illustraties" data-nr="39">
+            <img class="werk__beeld" src="../img/portfolio/web/flyer-bongerd-nieuwe-ouders.jpg" alt="Twee flyers met praktische informatie voor ouders van peuters en kleuters" loading="lazy" width="800" height="534">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Kindcentrum De Bongerd</span>
+              <h3>Flyer voor ouders</h3>
+              <p>De ouders krijgen de flyer bij de informatiegids over het kindcentrum. In de flyer staat praktische informatie over hoe het er in de peuteropvang en op school aan toe gaat.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst illustraties" data-nr="40">
+            <img class="werk__beeld" src="../img/portfolio/web/pjschool-welkomboekje.jpg" alt="Geïllustreerd boekje met een getekende school en een kind dat uit het raam kijkt" loading="lazy" width="800" height="511">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Gulden Bodem (voorheen PJ-school)</span>
+              <h3>Welkomboekje</h3>
+              <p>Peuters en kleuters die komen kennismaken op school krijgen aan de hand van het boekje een rondleiding. Daarna krijgen ze het boekje mee naar huis. Zo kunnen ze thuis nog eens bekijken hoe het gaat in het kindcentrum.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst illustraties" data-nr="41">
+            <img class="werk__beeld" src="../img/portfolio/web/monastieke-leerhuis.jpg" alt="Kloostergang met de tekst ‘het monastieke leerhuis’ en zes iconen voor stilte, lectio divina, pelgrimeren, benedictijnse wijsheid, gemeenschap zijn en vieren" loading="lazy" width="800" height="502">
+            <div class="werk__inhoud">
+              <h3>Monastieke Leerhuis</h3>
+              <p>Op de onepager wordt uitgelegd waar het Monastieke Leerhuis en de zes praktijken voor staan.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst illustraties" data-nr="42">
+            <img class="werk__beeld" src="../img/portfolio/web/welkomboekje-bongerd.jpg" alt="Geïllustreerd boekje met kinderen die buiten spelen bij de school" loading="lazy" width="800" height="533">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Kindcentrum De Bongerd</span>
+              <h3>Welkomboekje</h3>
+              <p>Peuters en kleuters die komen kennismaken op school krijgen aan de hand van het boekje een rondleiding. Daarna krijgen ze het boekje mee naar huis. Zo kunnen ze thuis nog eens bekijken hoe het gaat in het kindcentrum.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst" data-nr="43">
+            <img class="werk__beeld" src="../img/portfolio/web/informatiegids-bongerd.jpg" alt="Drie informatiegidsen met een getekende boom en vogeltjes op de voorkant" loading="lazy" width="800" height="534">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Kindcentrum De Bongerd</span>
+              <h3>Informatiegids</h3>
+              <p>Op basis van de bestaande teksten en de wettelijke eisen voor een schoolgids heb ik nieuwe teksten geschreven en vormgegeven rondom de kernwaarden van het kindcentrum.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="44">
+            <img class="werk__beeld werk__beeld--logo" src="../img/portfolio/web/logo-ontdekhof.jpg" alt="Logo van Ontdekhof: bomen in de vorm van een wereldbol, vergrootglas, tandwiel en ander ontdekgereedschap" loading="lazy" width="585" height="585">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Kindcentrum De Bongerd</span>
+              <h3>Logo Ontdekhof</h3>
+              <p>Logo voor het talentenprogramma van het kindcentrum.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="45">
+            <img class="werk__beeld" src="../img/portfolio/web/zeebenen-in-de-klas-achterkant.jpg" alt="Informatieve placemat met uitleg en foto’s over werken op zee" loading="lazy" width="800" height="569">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.onderwijstuin.nl/">Onderwijstuin</a></span>
+              <h3>Informatieve placemat Zeebenen in de klas</h3>
+              <p>Een informatieve placemat gaat over leven aan boord van een schip, soorten schepen en beroepen op zee. Een hele wereld om te ontdekken!</p>
+              <a class="werk__link" href="https://www.onderwijstuin.nl/informatieve-placemat-zeebenen-in-de-klas/">Gratis lesmateriaal bekijken <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst" data-nr="46">
+            <img class="werk__beeld" src="../img/portfolio/web/sjoechem.jpg" alt="Logo van Sjoechem! boerderijdieren met een molen, schuur, laarzen en boerengereedschap" loading="lazy" width="800" height="686">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Lieke van der Palen</span>
+              <h3>Spelregels Sjoechem!</h3>
+              <p>Sjoechem! is een strategisch kennisspel waarbij de spelers de 8 juiste spelkaarten van dezelfde kleur in bezit moeten krijgen. Daarvoor moeten de spelers hun kennis logisch inzetten, en onderhandelen. Het spel haalt je uit je stoel!</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="47">
+            <img class="werk__beeld" src="../img/portfolio/web/wildlands-placemat-ijsbeer-voorkant.jpg" alt="Placemat over de ijsbeer met onderwaterfoto’s, een paspoort en weetjes" loading="lazy" width="800" height="569">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.onderwijstuin.nl/">Onderwijstuin</a></span>
+              <h3>Informatieve placemats Wildlands</h3>
+              <p>Voor <a href="https://www.wildlands.nl/">Wildlands</a> maakte ik informatieve placemats over vijf dieren uit het park, van de witte neushoorn tot de ijsbeer. Wat een prachtige dieren leven er in de dierentuin van Emmen!</p>
+              <a class="werk__link" href="https://www.onderwijstuin.nl/belevingsplacemats-wildlands/">Gratis lesmateriaal bekijken <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="48">
+            <img class="werk__beeld" src="../img/portfolio/web/bever-bink.jpg" alt="Getekende bever en eekhoorn bij de titel ‘Bever Bink, hapklaar voor de start’" loading="lazy" width="800" height="799">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Stichting Kinder- en jeugdtandverzorging Deventer e.o.</span>
+              <h3>Tandenpoetsen met Bever Bink</h3>
+              <p>Samen met Jolanda van der Marel schreef ik lesmateriaal waarmee kinderen in groep 1 en 2 een week lang over de tandarts, het gebit en mondverzorging kunnen werken. Bij het pakket hoort een leskist en een logeerkoffer. Hapklaar voor de start!</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="49">
+            <img class="werk__beeld werk__beeld--logo" src="../img/portfolio/web/logo-jose-korsaan.jpg" alt="Logo van José Korsaan: gekleurde letters i als mensen met een duif erboven" loading="lazy" width="581" height="558">
+            <div class="werk__inhoud">
+              <span class="werk__klant">José Korsaan</span>
+              <h3>Logo Inspirerend jeugdwerk</h3>
+              <p>José geeft trainingen en ontwikkelt hulpmiddelen voor jongerenwerkers in kerken. De trainingen helpen om om te gaan met verschillen, jongeren te motiveren en om aan te sluiten bij de belevingswereld van jongeren.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="tekst illustraties" data-nr="50">
+            <img class="werk__beeld werk__beeld--links" src="../img/portfolio/web/bootcamproute-diepenveen.jpg" alt="Startbord met de plattegrond van de bootcamproute" loading="lazy" width="800" height="429">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.facebook.com/StichtingVrijDeventer/">Stichting Vrij Deventer</a></span>
+              <h3>Startbord Bootcamproute</h3>
+              <p>De <a href="https://www.google.nl/maps/@52.2821237,6.1283973,18.38z">bootcamproute in Diepenveen</a> staat voor actief bewegen op je eigen niveau in een uitdagende omgeving dichtbij huis!</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="51">
+            <img class="werk__beeld" src="../img/portfolio/web/kristal-uitspraken-leren.jpg" alt="Poster met gekleurde vlakken en tekeningen bij uitspraken over hoe kinderen leren" loading="lazy" width="800" height="1116">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Het Kristal</span>
+              <h3>Inspiratieposter</h3>
+              <p>Een inspiratieposter voor het team over de manier waarop zij samen bezig zijn met de manier waarop kinderen leren.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="52">
+            <img class="werk__beeld" src="../img/portfolio/web/kernwaarden-bongerd.jpg" alt="Vier getekende bomen: een met hartjes, een met vogeltjes, een groepje bomen en een boom als wereldbol" loading="lazy" width="800" height="293">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Kindcentrum De Bongerd</span>
+              <h3>Visualisatie kernwaarden</h3>
+              <p>Een uitwerking van de kernwaarden van waaruit de school het onderwijs vorm wil geven.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="53">
+            <img class="werk__beeld werk__beeld--boven" src="../img/portfolio/web/infographic-beweegroute.jpg" alt="Infographic in vier stappen met tekeningen van routes, oefeningen en een plattegrond" loading="lazy" width="800" height="1125">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.facebook.com/StichtingVrijDeventer/">Stichting Vrij Deventer</a></span>
+              <h3>Infographic Beweegroute Maken</h3>
+              <p>De infographic laat stap voor stap zien hoe je als trainer, fysiotherapeut of enthousiasteling zelf een beweegroute maakt: oefeningen op bankjes, muurtjes en paaltjes in de openbare ruimte.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="54">
+            <img class="werk__beeld" src="../img/portfolio/web/lekkerboer-placemat.jpg" alt="Placemat met een groot leeg bord in het midden, rode laarzen en getekende groenten" loading="lazy" width="800" height="566">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.lekkerboer.nl/">LekkerBoer!</a></span>
+              <h3>LekkerBoer!</h3>
+              <p>Met de BSO of hun ouders ontdekken kinderen de boerderij: handen in de klei, voeten in de wei. Op de kaart kruisen ze aan wat ze deden en bij het eten ligt er een kleurrijke placemat.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="illustraties" data-nr="55">
+            <img class="werk__beeld werk__beeld--logo" src="../img/portfolio/web/logo-saam.jpg" alt="Logo van SAam: gekleurde mensjes in een blauw bootje" loading="lazy" width="800" height="516">
+            <div class="werk__inhoud">
+              <span class="werk__klant">SAam</span>
+              <h3>SAam</h3>
+              <p>Het logo voor SAam, de thuisfrontstichting van Gerda Bastiaan, verbeeldt de kustlijn van Zuid-Afrika en een schuitje waarin verschillende mensen even mee kunnen varen.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="56">
+            <img class="werk__beeld" src="../img/portfolio/web/onze-school-is-present.jpg" alt="Getekende straat met huizen, een busje en tekstballonnen" loading="lazy" width="800" height="316">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.present.nl/">Stichting Present Nederland</a> en <a href="https://www.viaa.nl/">Hogeschool Viaa</a></span>
+              <h3>Methodiek ‘Onze school is Present’</h3>
+              <p>Ik ontwikkelde een methode voor leerlingen die zich vrijwillig inzetten voor kwetsbare mensen in hun omgeving. Zo werken ze aan actief burgerschap.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="57">
+            <img class="werk__beeld werk__beeld--boven" src="../img/portfolio/web/present-samen-kleuren-we-de-klas.jpg" alt="" loading="lazy" width="500" height="707">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://stichtingpresent.nl/deventer/">Stichting Present Deventer</a></span>
+              <h3>Samen kleuren we de klas</h3>
+              <p>Met Jolanda van der Marel schreef ik een lesbrief waarin leerlingen tijdens een gewone lesdag ervaren hoe het is om er met hun talenten voor een ander te zijn.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief illustraties" data-nr="58">
+            <img class="werk__beeld werk__beeld--links" src="../img/portfolio/web/got-it-taal.jpg" alt="Uitleganimatie over tussenletters in samenstellingen met de blog ‘Samantha’s shopavonturen’" loading="lazy" width="800" height="449">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.thiememeulenhoff.nl/">ThiemeMeulenhoff</a></span>
+              <h3>Got it?! taal</h3>
+              <p>Samen met de auteurs van Got it?! maakte ik uitleganimaties voor taal: over spelling, tekstsoorten en luisteren, van referentieniveau 1F tot 3F.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="59">
+            <img class="werk__beeld werk__beeld--boven" src="../img/portfolio/web/grenzeloossite.jpg" alt="Website van Grenzeloos met drie digibordmethodes voor wereldoriëntatie" loading="lazy" width="800" height="595">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Blink Educatie</span>
+              <h3>Grenzeloos</h3>
+              <p>Voor Grenzeloos schreef ik mee aan vier thema’s van Nederland tot alle werelddelen, van cultuur tot identiteit. Deze thema’s zijn inmiddels opgenomen in de lessen in Blink Wereld geïntegreerd.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief illustraties" data-nr="60">
+            <img class="werk__beeld" src="../img/portfolio/web/got-it-rekenen.jpg" alt="Dashboard van Got it?! Rekenen met het totaaloverzicht en de voortgang van een leerling" loading="lazy" width="480" height="354">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.thiememeulenhoff.nl/">ThiemeMeulenhoff</a></span>
+              <h3>Got it?! rekenen</h3>
+              <p>Voor de adaptieve leeromgeving Got it?! schreef ik scripts en maakte ik uitleganimaties van een minuut die rekenonderwerpen in een praktische situatie uitleggen.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="61">
+            <img class="werk__beeld werk__beeld--boven" src="../img/portfolio/web/moreel-competent-respect.jpg" alt="Voorkant van de lesbrief ‘Respect is een deugd’ met een jongen die met de armen over elkaar tegen een muur leunt" loading="lazy" width="800" height="1132">
+            <div class="werk__inhoud">
+              <span class="werk__klant">Lectoraat Morele Vorming</span>
+              <h3>Moreel competent</h3>
+              <p>Voor het Lectoraat Morele Vorming schreef ik lesbrieven voor het voortgezet onderwijs over de deugden respect, maat, vriendschap en eerlijkheid.</p>
+            </div>
+          </article>
+          <article class="werk" data-categorie="educatief" data-nr="62">
+            <img class="werk__beeld werk__beeld--boven" src="../img/portfolio/web/lesbrief-levensjas.jpg" alt="Tekening van een rode jas met herinneringen in de zakken, zoals een teddybeer en een foto" loading="lazy" width="800" height="1132">
+            <div class="werk__inhoud">
+              <span class="werk__klant"><a href="https://www.pastorliesbethjonas.nl/">Kinderpastor Liesbeth</a></span>
+              <h3>Levensjas</h3>
+              <p>Met pabostudenten ontwikkelde ik verwerkingsopdrachten bij de Levensjas, waarmee basisschoolkinderen op een laagdrempelige manier nadenken over verlies.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="opdrachtgevers">
+          <h6>Ik werkte onder meer voor</h6>
+          <div class="opdrachtgevers__groep">
+            <h6>Uitgevers</h6>
+            <ul>
+              <li><img src="../img/logos/blink-educatioin.svg" alt="Blink Educatie"></li>
+              <li><img src="../img/logos/levend-water.jpg" alt="Levend Water"></li>
+              <li><img src="../img/logos/noordhoff.svg" alt="Noordhoff"></li>
+              <li><img src="../img/logos/onderwijstuin.png" alt="Onderwijstuin"></li>
+              <li><img src="../img/logos/thiememeulenhoff.svg" alt="ThiemeMeulenhoff"></li>
+            </ul>
+          </div>
+          <div class="opdrachtgevers__groep">
+            <h6>Organisaties</h6>
+            <ul>
+              <li><img src="../img/logos/eleos.svg" alt="Eleos"></li>
+              <li><img src="../img/logos/logo-FLR.png" alt="FutureLifeResearch"></li>
+              <li><img src="../img/logos/hogeschool-viaa.png" alt="Hogeschool Viaa"></li>
+              <li><img src="../img/logos/meester-geertshuis.png" alt="Meester Geertshuis"></li>
+              <li><img src="../img/logos/mix%26co.png" alt="Mix&amp;Co"></li>
+              <li><img src="../img/logos/ruimtemakers.png" alt="Ruimtemakers"></li>
+              <li><img src="../img/logos/stichting-de-welle.png" alt="Stichting De Welle"></li>
+              <li><img src="../img/logos/stichting-present.png" alt="Stichting Present Nederland"></li>
+              <li><img src="../img/logos/stichting-vrij-deventer.png" alt="Stichting Vrij Deventer"></li>
+              <li><img src="../img/logos/de-ontmoeting-deventer.png" alt="De Ontmoeting"></li>
+            </ul>
+          </div>
+          <div class="opdrachtgevers__groep">
+            <h6>Kindcentra</h6>
+            <ul>
+              <li><img src="../img/logos/de-reflector.png" alt="De Reflector"></li>
+              <li><img src="../img/logos/gbs-de-bron.png" alt="GBS De Bron"></li>
+              <li><img src="../img/logos/gbs-de-morgenster.png" alt="GBS De Morgenster"></li>
+              <li><img src="../img/logos/gbs-guido-de-bres.png" alt="GBS Guido de Brès"></li>
+              <li><img src="../img/logos/kc-de-bongerd.png" alt="Kindcentrum De Bongerd"></li>
+              <li><img src="../img/logos/kc-kornalijn.png" alt="Kindcentrum Kornalijn"></li>
+              <li><img src="../img/logos/mijnplein-school-wijhe.png" alt="MijnPleinschool Wijhe"></li>
+              <li><img src="../img/logos/rijk-van-baalder.png" alt="Rijk van Baalder"></li>
+              <li><img src="../img/logos/stichting_koalah.png" alt="Stichting Koalah"></li>
+              <li><img src="../img/logos/gulden-bodem.png" alt="CKC Gulden Bodem"></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sectie sectie--donker cta">
+      <div class="container">
+        <h2>Samen aan de slag?</h2>
+        <p>Heb je een project in gedachten of wil je weten wat ik voor je kan betekenen?</p>
+        <a class="knop knop--wit" href="https://docs.google.com/forms/d/e/1FAIpQLSfENztwzHC5kzH8Al3qNXaC1zB1USvnThhRaX_HegEi_tvbJw/viewform">Neem contact op</a>
+      </div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="raster">
+        <div>
+          <h6>Gegevens</h6>
+          <p>Pauline Buit<br>KvK 51355655<br>BTW NL002112461B21</p>
+        </div>
+        <div>
+          <h6>Contact</h6>
+          <p>Neem contact op via het <a href="https://docs.google.com/forms/d/e/1FAIpQLSfENztwzHC5kzH8Al3qNXaC1zB1USvnThhRaX_HegEi_tvbJw/viewform">contactformulier</a>.</p>
+        </div>
+        <div>
+          <h6>Webshop</h6>
+          <p>Fantasiekaarten, werkboeken en gratis hulpmiddelen voor zelfstandig werken vind je in de <a href="https://payhip.com/paulinebuit">webshop</a>.</p>
+        </div>
+        <div>
+          <h6>Volg mij</h6>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/paulinebuit/">LinkedIn</a></li><li><a href="https://www.instagram.com/paulinebuit/">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__onder">© 2026 Pauline Buit</div>
+    </div>
+  </footer>
+  <script src="../js/filter.js" defer></script>
+</body>
+</html>

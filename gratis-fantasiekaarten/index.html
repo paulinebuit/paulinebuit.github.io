@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gratis Fantasiekaarten – Pauline Buit</title>
+  <meta name="description" content="Gratis Fantasiekaarten om uit te proberen: creatieve opdrachtkaarten voor de basisschool, voor de Kinderboekenweek, Sinterklaas en zelfstandig keuzewerk.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/fantasiekaarten.css">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
+  <link rel="icon" href="../favicon.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+</head>
+<body>
+  <a class="skiplink" href="#inhoud">Naar de inhoud</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="../index.html">
+        <img class="logo__foto" src="../img/algemeen/pauline-avatar.jpg" alt="">
+        <span class="logo__tekst">
+          <span class="logo__naam">Pauline Buit</span>
+          <span class="logo__ondertitel">Onderwijskundige en educatief auteur</span>
+        </span>
+      </a>
+      <nav class="hoofdmenu" aria-label="Hoofdmenu">
+        <ul>
+          <li><a href="../open-opdrachten/">open opdrachten</a></li>
+          <li><a href="../portfolio/">portfolio</a></li>
+          <li><a href="../materialen/" aria-current="page">materialen</a></li>
+          <li><a href="../blog/">blog</a></li>
+          <li><a href="../over-mij/">over mij</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+      <main id="inhoud">
+
+    <!-- KOP: woordbeeld op aquarelachtergrond; schaalt mee op een telefoon -->
+    <section class="fk-hero">
+      <h1><img src="../img/gratis-fantasiekaarten/fk-kop.jpg" alt="Fantasiekaarten" width="3200" height="408"></h1>
+    </section>
+
+    <!-- INTRO -->
+    <section class="sectie fk-intro">
+      <div class="container">
+        <div class="fk-intro__tekst">
+          <h2>Klassieke Fantasiekaarten proberen</h2>
+        <p>Op deze pagina staan alle gratis Klassieke Fantasiekaarten: voorbeelden uit de schoolsets en kaarten die gemaakt zijn voor speciale gelegenheden, zoals de Kinderboekenweek en Sinterklaas.</p>
+        </div>
+        <ol class="fk-stappen">
+          <li><strong>Kies een kaart</strong>Laat de kinderen zelf kiezen, of trek er samen drie bij <a href="#fk3">Kies uit drie</a>.</li>
+          <li><strong>Maak iets</strong>Bij sommige opdrachten staat welke materialen je kunt gebruiken. Dat hoeft niet! Je kunt ook andere materialen kiezen.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- KIES UIT DRIE: werkt ook op het digibord (knop Volledig scherm) -->
+    <section class="sectie sectie--donker fk3" id="fk3">
+      <div class="container">
+        <h2>Kies uit drie</h2>
+        <p style="max-width:560px;margin:0 auto 1.5rem">Drie kaarten liggen omgekeerd. Klik op een kaart om ze alle drie om te draaien. Welke kies jij?</p>
+        <div class="fk3__keuze">
+          <label for="fk3-keuze">Trek uit:</label>
+          <select id="fk3-keuze"><option value="alles">alle kaarten</option><option value="zonder">zonder tekst</option><option value="tekenen">tekenen</option><option value="ontwerpen">ontwerpen</option><option value="knippen">knippen en plakken</option><option value="creatiefschrijven">creatief schrijven</option></select>
+        </div>
+        <div class="fk3__kaarten">
+          <button type="button" class="fk3-kaart"><span class="fk3-kaart__binnen"><span class="fk3-kaart__achter"><span class="fk3-kaart__vraag">?</span><span class="fk3-kaart__tekst">Fantasiekaart</span></span><span class="fk3-kaart__voor"><img src="" alt=""></span></span></button>
+          <button type="button" class="fk3-kaart"><span class="fk3-kaart__binnen"><span class="fk3-kaart__achter"><span class="fk3-kaart__vraag">?</span><span class="fk3-kaart__tekst">Fantasiekaart</span></span><span class="fk3-kaart__voor"><img src="" alt=""></span></span></button>
+          <button type="button" class="fk3-kaart"><span class="fk3-kaart__binnen"><span class="fk3-kaart__achter"><span class="fk3-kaart__vraag">?</span><span class="fk3-kaart__tekst">Fantasiekaart</span></span><span class="fk3-kaart__voor"><img src="" alt=""></span></span></button>
+        </div>
+        <div class="fk3__knoppen">
+          <button type="button" class="knop knop--wit" id="fk3-schud">Schud opnieuw</button>
+          <button type="button" class="knop knop--rand" id="fk3-vol" style="color:var(--wit);border-color:var(--wit)">Volledig scherm</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALLE KAARTEN: filters op categorie (kleur) en thema -->
+    <section class="sectie" id="alle-kaarten">
+      <div class="container">
+        <div class="sectie__kop">
+          <h2>Alle gratis kaarten</h2>
+          <h4>Klik op een kaart om hem groot te bekijken.</h4>
+        </div>
+        <div class="fk-filters">
+          <div class="fk-filters__groep"><span class="fk-filters__kop fk-filters__kop--leeg" aria-hidden="true"></span><button type="button" class="fk-chip" data-cat="alles" aria-pressed="true">Alle kaarten</button><select id="fk-thema" aria-label="Thema"><option value="alles">Alle thema's</option><option value="sinterklaas">Sinterklaas</option><option value="reizen">Op reis</option><option value="kbw2024">Lekker eigenwijs! (KBW 2024)</option><option value="kbw2023">Bij mij thuis (KBW 2023)</option><option value="kbw2022">Gi-ga-groen (KBW 2022)</option><option value="kbw2021">Worden wat je wil (KBW 2021)</option><option value="kbw2020">En toen? (KBW 2020)</option><option value="kbw2018">Kom erbij! (KBW 2018)</option><option value="kbw2017">Gruwelijk eng! (KBW 2017)</option><option value="kbw2016">Voor altijd jong! (KBW 2016)</option><option value="kbw2015">Raar maar waar (KBW 2015)</option><option value="kbw2014">Feest! (KBW 2014)</option></select></div>
+          <div class="fk-filters__groep"><span class="fk-filters__kop">Zonder tekst</span><button type="button" class="fk-chip" data-cat="wiewoonthier" aria-pressed="false"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</button><button type="button" class="fk-chip" data-cat="watwordtgemaakt" aria-pressed="false"><span class="stip" style="--k:#00aeef"></span>Wat wordt gemaakt?</button><button type="button" class="fk-chip" data-cat="watgebeurthierna" aria-pressed="false"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</button><button type="button" class="fk-chip" data-cat="watzienzij" aria-pressed="false"><span class="stip" style="--k:#264190"></span>Wat zien zij?</button></div>
+          <div class="fk-filters__groep"><span class="fk-filters__kop">Met opdracht</span><button type="button" class="fk-chip" data-cat="tekenen" aria-pressed="false"><span class="stip" style="--k:#8dc73f"></span>Tekenen</button><button type="button" class="fk-chip" data-cat="ontwerpen" aria-pressed="false"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</button><button type="button" class="fk-chip" data-cat="knippen" aria-pressed="false"><span class="stip" style="--k:#f38120"></span>Knippen en plakken</button><button type="button" class="fk-chip" data-cat="creatiefschrijven" aria-pressed="false"><span class="stip" style="--k:#ed0090"></span>Creatief schrijven</button><button type="button" class="fk-chip" data-cat="buiten" aria-pressed="false"><span class="stip" style="--k:#016738"></span>Buiten</button></div>
+        </div>
+        <p class="fk-aantal" id="fk-aantal" aria-live="polite"></p>
+        <!-- KAARTEN: data-cat = categorie (kleur), data-thema = thema('s), data-groot = grote versie -->
+        <div class="raster">
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="kbw2024" data-groot="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek.jpg">
+            <img src="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek-klein.jpg" alt="Fantasiekaart Wie woont hier?: huis dat op zijn kop staat" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li><li class="label">Lekker eigenwijs! (KBW 2024)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="kbw2024" data-groot="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek2.jpg">
+            <img src="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek2-klein.jpg" alt="Fantasiekaart Wie woont hier?: huis op een klein eilandje in het water" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li><li class="label">Lekker eigenwijs! (KBW 2024)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="kbw2024" data-groot="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek3.jpg">
+            <img src="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek3-klein.jpg" alt="Fantasiekaart Wie woont hier?: boomhut met een laddertje in een holle boom" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li><li class="label">Lekker eigenwijs! (KBW 2024)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="kbw2024" data-groot="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek4.jpg">
+            <img src="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek4-klein.jpg" alt="Fantasiekaart Wie woont hier?: luchtschip in de ruimte" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li><li class="label">Lekker eigenwijs! (KBW 2024)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="kbw2024" data-groot="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek5.jpg">
+            <img src="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek5-klein.jpg" alt="Fantasiekaart: Samenstelling: ontwerp een uitvinding door twee dingen te combineren" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li><li class="label">Lekker eigenwijs! (KBW 2024)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="kbw2024" data-groot="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek6.jpg">
+            <img src="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek6-klein.jpg" alt="Fantasiekaart: Supereigenwijs: teken jezelf als superheld" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Lekker eigenwijs! (KBW 2024)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="kbw2024 reizen" data-groot="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek7.jpg">
+            <img src="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek7-klein.jpg" alt="Fantasiekaart: Reiskabouter: teken een tuinkabouter op reis" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Lekker eigenwijs! (KBW 2024)</li><li class="label">Op reis</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="knippen" data-groep="met" data-thema="kbw2024" data-groot="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek8.jpg">
+            <img src="../img/fantasiekaarten/2024-fantasiekaarten-kinderboekenweek8-klein.jpg" alt="Fantasiekaart: Pixelkunst: maak een portret van papieren vierkantjes" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Knippen en plakken</li><li class="label">Lekker eigenwijs! (KBW 2024)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="kbw2023" data-groot="../img/fantasiekaarten/2023-fantasiekaarten-kbw.jpg">
+            <img src="../img/fantasiekaarten/2023-fantasiekaarten-kbw-klein.jpg" alt="Fantasiekaart Wie woont hier?: huis met een grasdak" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li><li class="label">Bij mij thuis (KBW 2023)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="kbw2023" data-groot="../img/fantasiekaarten/2023-fantasiekaarten-kbw2.jpg">
+            <img src="../img/fantasiekaarten/2023-fantasiekaarten-kbw2-klein.jpg" alt="Fantasiekaart Wie woont hier?: scheepswrak onder water" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li><li class="label">Bij mij thuis (KBW 2023)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="kbw2023" data-groot="../img/fantasiekaarten/2023-fantasiekaarten-kbw3.jpg">
+            <img src="../img/fantasiekaarten/2023-fantasiekaarten-kbw3-klein.jpg" alt="Fantasiekaart Wie woont hier?: kasteel in de mist" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li><li class="label">Bij mij thuis (KBW 2023)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="kbw2023" data-groot="../img/fantasiekaarten/2023-fantasiekaarten-kbw4.jpg">
+            <img src="../img/fantasiekaarten/2023-fantasiekaarten-kbw4-klein.jpg" alt="Fantasiekaart Wie woont hier?: blauw huisje bovenop een brug" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li><li class="label">Bij mij thuis (KBW 2023)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="kbw2023" data-groot="../img/fantasiekaarten/2023-fantasiekaarten-kbw5.jpg">
+            <img src="../img/fantasiekaarten/2023-fantasiekaarten-kbw5-klein.jpg" alt="Fantasiekaart: Past-als-m&#x27;n-jas-huis: ontwerp een huis dat bij je past" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li><li class="label">Bij mij thuis (KBW 2023)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="kbw2023" data-groot="../img/fantasiekaarten/2023-fantasiekaarten-kbw6.jpg">
+            <img src="../img/fantasiekaarten/2023-fantasiekaarten-kbw6-klein.jpg" alt="Fantasiekaart: Huisfavoriet: teken jullie favoriete maaltijd" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Bij mij thuis (KBW 2023)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="kbw2023" data-groot="../img/fantasiekaarten/2023-fantasiekaarten-kbw7.jpg">
+            <img src="../img/fantasiekaarten/2023-fantasiekaarten-kbw7-klein.jpg" alt="Fantasiekaart: Thuisdieren: teken je huisgenoten als dieren" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Bij mij thuis (KBW 2023)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="creatiefschrijven" data-groep="met" data-thema="kbw2023" data-groot="../img/fantasiekaarten/2023-fantasiekaarten-kbw8.jpg">
+            <img src="../img/fantasiekaarten/2023-fantasiekaarten-kbw8-klein.jpg" alt="Fantasiekaart: Thuisgeluiden: schrijf over de geluiden in huis" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#ed0090"></span>Creatief schrijven</li><li class="label">Bij mij thuis (KBW 2023)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="buiten" data-groep="buiten" data-thema="kbw2022" data-groot="../img/fantasiekaarten/2022-fantasiekaarten-buiten.jpg">
+            <img src="../img/fantasiekaarten/2022-fantasiekaarten-buiten-klein.jpg" alt="Fantasiekaart: Rond je natuur: maak buiten een kunstwerk van natuurlijke spullen" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#016738"></span>Buiten</li><li class="label">Gi-ga-groen (KBW 2022)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="buiten" data-groep="buiten" data-thema="kbw2022" data-groot="../img/fantasiekaarten/2022-fantasiekaarten-buiten2.jpg">
+            <img src="../img/fantasiekaarten/2022-fantasiekaarten-buiten2-klein.jpg" alt="Fantasiekaart: Buitenbeweging: ontwerp een beweegroute" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#016738"></span>Buiten</li><li class="label">Gi-ga-groen (KBW 2022)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="buiten" data-groep="buiten" data-thema="kbw2022" data-groot="../img/fantasiekaarten/2022-fantasiekaarten-buiten3.jpg">
+            <img src="../img/fantasiekaarten/2022-fantasiekaarten-buiten3-klein.jpg" alt="Fantasiekaart: Buitenstebinnen: maak een silhouet en fotografeer het in de natuur" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#016738"></span>Buiten</li><li class="label">Gi-ga-groen (KBW 2022)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="kbw2022" data-groot="../img/fantasiekaarten/2022-fantasiekaarten-kbw4.jpg">
+            <img src="../img/fantasiekaarten/2022-fantasiekaarten-kbw4-klein.jpg" alt="Fantasiekaart: Water voor later: ontwerp iets om regenwater op te vangen" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li><li class="label">Gi-ga-groen (KBW 2022)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="kbw2022" data-groot="../img/fantasiekaarten/2022-fantasiekaarten-kbw5.jpg">
+            <img src="../img/fantasiekaarten/2022-fantasiekaarten-kbw5-klein.jpg" alt="Fantasiekaart: Gi-ga-grappige groente: teken een strip met groente" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Gi-ga-groen (KBW 2022)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="kbw2022" data-groot="../img/fantasiekaarten/2022-fantasiekaarten-kbw6.jpg">
+            <img src="../img/fantasiekaarten/2022-fantasiekaarten-kbw6-klein.jpg" alt="Fantasiekaart: Wereldblad: teken de nerven van een blad" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Gi-ga-groen (KBW 2022)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="kbw2022" data-groot="../img/fantasiekaarten/2022-fantasiekaarten-kbw7.jpg">
+            <img src="../img/fantasiekaarten/2022-fantasiekaarten-kbw7-klein.jpg" alt="Fantasiekaart: Natuurleur: teken patronen uit de natuur" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Gi-ga-groen (KBW 2022)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="knippen" data-groep="met" data-thema="kbw2022" data-groot="../img/fantasiekaarten/2022-fantasiekaarten-kbw8.jpg">
+            <img src="../img/fantasiekaarten/2022-fantasiekaarten-kbw8-klein.jpg" alt="Fantasiekaart: Vergroening: knip en plak een groen gebouw" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Knippen en plakken</li><li class="label">Gi-ga-groen (KBW 2022)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="kbw2022" data-groot="../img/fantasiekaarten/2022-fantasiekaarten-kinderboekenweek.jpg">
+            <img src="../img/fantasiekaarten/2022-fantasiekaarten-kinderboekenweek-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: poppen van vlinders aan een tak" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li><li class="label">Gi-ga-groen (KBW 2022)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="kbw2022" data-groot="../img/fantasiekaarten/2022-fantasiekaarten-kinderboekenweek2.jpg">
+            <img src="../img/fantasiekaarten/2022-fantasiekaarten-kinderboekenweek2-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: jong plantje dat uit de aarde komt" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li><li class="label">Gi-ga-groen (KBW 2022)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="kbw2022" data-groot="../img/fantasiekaarten/2022-fantasiekaarten-kinderboekenweek3.jpg">
+            <img src="../img/fantasiekaarten/2022-fantasiekaarten-kinderboekenweek3-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: kind dat met zijn handen tegen een boom staat" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li><li class="label">Gi-ga-groen (KBW 2022)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="kbw2021" data-groot="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus.jpg">
+            <img src="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus-klein.jpg" alt="Fantasiekaart Wat zien zij?: onderzoeker achter een microscoop" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li><li class="label">Worden wat je wil (KBW 2021)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="kbw2021" data-groot="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus2.jpg">
+            <img src="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus2-klein.jpg" alt="Fantasiekaart Wat zien zij?: zangeres op een podium" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li><li class="label">Worden wat je wil (KBW 2021)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="kbw2021" data-groot="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus3.jpg">
+            <img src="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus3-klein.jpg" alt="Fantasiekaart Wat zien zij?: model op de catwalk" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li><li class="label">Worden wat je wil (KBW 2021)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="kbw2021" data-groot="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus4.jpg">
+            <img src="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus4-klein.jpg" alt="Fantasiekaart Wat zien zij?: piloot in een helikopter" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li><li class="label">Worden wat je wil (KBW 2021)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="kbw2021" data-groot="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus5.jpg">
+            <img src="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus5-klein.jpg" alt="Fantasiekaart Wat zien zij?: arts met een virtual-realitybril" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li><li class="label">Worden wat je wil (KBW 2021)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="kbw2021" data-groot="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus6.jpg">
+            <img src="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus6-klein.jpg" alt="Fantasiekaart Wat zien zij?: cameraploeg aan het filmen" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li><li class="label">Worden wat je wil (KBW 2021)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="kbw2021" data-groot="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus7.jpg">
+            <img src="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus7-klein.jpg" alt="Fantasiekaart Wat zien zij?: bouwvakkers bij een gebouw" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li><li class="label">Worden wat je wil (KBW 2021)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="kbw2021" data-groot="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus8.jpg">
+            <img src="../img/fantasiekaarten/2021-fantasiekaarten-kbw-bonus8-klein.jpg" alt="Fantasiekaart Wat zien zij?: kok die een gerecht opmaakt" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li><li class="label">Worden wat je wil (KBW 2021)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="kbw2020" data-groot="../img/fantasiekaarten/fantasiekaartkbw20.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw20-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: ridder in een donker bos" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li><li class="label">En toen? (KBW 2020)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="kbw2020" data-groot="../img/fantasiekaarten/fantasiekaartkbw202.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw202-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: prinses die slaapt in het gras" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li><li class="label">En toen? (KBW 2020)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="kbw2020" data-groot="../img/fantasiekaarten/fantasiekaartkbw203.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw203-klein.jpg" alt="Fantasiekaart Wat zien zij?: mensen die zich verdringen voor een beroemd schilderij" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li><li class="label">En toen? (KBW 2020)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="kbw2020" data-groot="../img/fantasiekaarten/fantasiekaartkbw204.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw204-klein.jpg" alt="Fantasiekaart Wat zien zij?: prehistorische jager in het bos" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li><li class="label">En toen? (KBW 2020)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="kbw2020" data-groot="../img/fantasiekaarten/fantasiekaartkbw205.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw205-klein.jpg" alt="Fantasiekaart: Voor-de-gek-bouwerij: ontwerp een folly, een nepruïne" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li><li class="label">En toen? (KBW 2020)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="kbw2020" data-groot="../img/fantasiekaarten/fantasiekaartkbw206.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw206-klein.jpg" alt="Fantasiekaart: Trotstekening: teken zoals de mensen in de grot" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">En toen? (KBW 2020)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="kbw2020" data-groot="../img/fantasiekaarten/fantasiekaartkbw207.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw207-klein.jpg" alt="Fantasiekaart: Museum van de week: teken je eigen museum" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">En toen? (KBW 2020)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="knippen" data-groep="met" data-thema="kbw2020" data-groot="../img/fantasiekaarten/fantasiekaartkbw208.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw208-klein.jpg" alt="Fantasiekaart: Waardewerk: knip en plak een Griekse vaas" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Knippen en plakken</li><li class="label">En toen? (KBW 2020)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-21.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-21-klein.jpg" alt="Fantasiekaart Wie woont hier?: gestrand ruimteschip in de woestijn" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-22.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-22-klein.jpg" alt="Fantasiekaart Wie woont hier?: blauw vogelhuisje in de vorm van een caravan" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-23.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-23-klein.jpg" alt="Fantasiekaart Wie woont hier?: huisje met een ronde deur onder een grasheuvel" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-6.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-6-klein.jpg" alt="Fantasiekaart Wie woont hier?: holle boomstam" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-7.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-7-klein.jpg" alt="Fantasiekaart Wie woont hier?: klein huisje tussen de herfstbladeren" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-8.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-8-klein.jpg" alt="Fantasiekaart Wie woont hier?: woonboot tussen palmbomen" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-9.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-9-klein.jpg" alt="Fantasiekaart Wie woont hier?: houten huisje dat aan een gevel hangt" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watwordtgemaakt" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-25.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-25-klein.jpg" alt="Fantasiekaart Wat wordt gemaakt?: strand met drijfhout, kistjes en een oude boot" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Wat wordt gemaakt?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watwordtgemaakt" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-26.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-26-klein.jpg" alt="Fantasiekaart Wat wordt gemaakt?: ladder, tractor, maan en een astronaut" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Wat wordt gemaakt?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watwordtgemaakt" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-27.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-27-klein.jpg" alt="Fantasiekaart Wat wordt gemaakt?: woestijn met een houten kar, een kanon en een schatkist" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Wat wordt gemaakt?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watwordtgemaakt" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-28.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-28-klein.jpg" alt="Fantasiekaart Wat wordt gemaakt?: stoel, koffers, een teil en een houten kist" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Wat wordt gemaakt?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-16.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-16-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: luchtballon die landt bij een picknicktafel" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-17.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-17-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: mensen die honden uitlaten op het strand" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-18.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-18-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: robotje met een roos onder een donkere lucht" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-19.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-19-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: flessenpost op het strand" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-2.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-2-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: hondje op een surfplank in het zwembad" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-11.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-11-klein.jpg" alt="Fantasiekaart Wat zien zij?: twee koala&#x27;s in een boom" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-12.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-12-klein.jpg" alt="Fantasiekaart Wat zien zij?: motorcrosser op een quad" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-13.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-13-klein.jpg" alt="Fantasiekaart Wat zien zij?: man die je aankijkt door een bril" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-14.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-14-klein.jpg" alt="Fantasiekaart Wat zien zij?: bij op een zonnebloem" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-3.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-3-klein.jpg" alt="Fantasiekaart Wat zien zij?: man in pak tussen een menigte" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-4.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-4-klein.jpg" alt="Fantasiekaart Wat zien zij?: vrouw die in de branding staat" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-10.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-10-klein.jpg" alt="Fantasiekaart: Afknipkalender: ontwerp een kalender om af te knippen tot een feestdag" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="reizen" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-20.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-20-klein.jpg" alt="Fantasiekaart: Weggebruik: ontwerp een nieuwe bestemming voor de snelweg" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li><li class="label">Op reis</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-klein.jpg" alt="Fantasiekaart: Leerstoel: ontwerp je eigen leerstoel" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-15.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-15-klein.jpg" alt="Fantasiekaart: Tulpenmanie: teken een tulpenveld" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-24.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-24-klein.jpg" alt="Fantasiekaart: Inhoudsopgave: teken alles wat in een auto zit, netjes op een rij" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="" data-groot="../img/fantasiekaarten/2020-fantasiekaarten-5.jpg">
+            <img src="../img/fantasiekaarten/2020-fantasiekaarten-5-klein.jpg" alt="Fantasiekaart: Ik zie, ik zie wat jij niet ziet: teken een stukje van je huis van heel dichtbij" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="kbw2018" data-groot="../img/fantasiekaarten/fantasiekaartkbw18.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw18-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: meisje dat alleen bij een gesloten schoolhek zit" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li><li class="label">Kom erbij! (KBW 2018)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="kbw2018" data-groot="../img/fantasiekaarten/fantasiekaartkbw182.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw182-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: jongen die wegkijkt van een groepje kinderen" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li><li class="label">Kom erbij! (KBW 2018)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="kbw2018" data-groot="../img/fantasiekaarten/fantasiekaartkbw183.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw183-klein.jpg" alt="Fantasiekaart: Verbonden: ontwerp een vriendschapssieraad" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li><li class="label">Kom erbij! (KBW 2018)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="kbw2018" data-groot="../img/fantasiekaarten/fantasiekaartkbw184.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw184-klein.jpg" alt="Fantasiekaart: Kom-er-bijsluiter: ontwerp een vriendschapspil met bijsluiter" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li><li class="label">Kom erbij! (KBW 2018)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="kbw2018 kbw2017" data-groot="../img/fantasiekaarten/fantasiekaartkbw185.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw185-klein.jpg" alt="Fantasiekaart: Mijn geliefde monster: teken je lievelingsmonster" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Kom erbij! (KBW 2018)</li><li class="label">Gruwelijk eng! (KBW 2017)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="kbw2018" data-groot="../img/fantasiekaarten/fantasiekaartkbw186.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw186-klein.jpg" alt="Fantasiekaart: Er kan nog meer bij: teken een zoekplaat" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Kom erbij! (KBW 2018)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="creatiefschrijven" data-groep="met" data-thema="kbw2018" data-groot="../img/fantasiekaarten/fantasiekaartkbw187.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw187-klein.jpg" alt="Fantasiekaart: Voor jou van mij: schrijf een complimentkaart" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#ed0090"></span>Creatief schrijven</li><li class="label">Kom erbij! (KBW 2018)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="knippen" data-groep="met" data-thema="kbw2018" data-groot="../img/fantasiekaarten/fantasiekaartkbw188.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw188-klein.jpg" alt="Fantasiekaart: Zeg het met kleur: maak een collage van gekleurd papier" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Knippen en plakken</li><li class="label">Kom erbij! (KBW 2018)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="kbw2017" data-groot="../img/fantasiekaarten/fantasiekaartkbw17.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw17-klein.jpg" alt="Fantasiekaart Wie woont hier?: grot met water" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li><li class="label">Gruwelijk eng! (KBW 2017)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="kbw2017" data-groot="../img/fantasiekaarten/fantasiekaartkbw172.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw172-klein.jpg" alt="Fantasiekaart Wie woont hier?: vervallen houten huis" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li><li class="label">Gruwelijk eng! (KBW 2017)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="kbw2017" data-groot="../img/fantasiekaarten/fantasiekaartkbw173.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw173-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: duiker oog in oog met een snoek" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li><li class="label">Gruwelijk eng! (KBW 2017)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="kbw2017" data-groot="../img/fantasiekaarten/fantasiekaartkbw174.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw174-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: slang met open bek" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li><li class="label">Gruwelijk eng! (KBW 2017)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="kbw2017" data-groot="../img/fantasiekaarten/fantasiekaartkbw175.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw175-klein.jpg" alt="Fantasiekaart: Monsterlijk schattig: teken een monster toen het nog klein was" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Gruwelijk eng! (KBW 2017)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="knippen" data-groep="met" data-thema="kbw2017" data-groot="../img/fantasiekaarten/fantasiekaartkbw176.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw176-klein.jpg" alt="Fantasiekaart: Verscheurd: maak een collage over angst" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Knippen en plakken</li><li class="label">Gruwelijk eng! (KBW 2017)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="creatiefschrijven" data-groep="met" data-thema="kbw2017 kbw2020" data-groot="../img/fantasiekaarten/fantasiekaartkbw177.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw177-klein.jpg" alt="Fantasiekaart: Wanted: schrijf een opsporingsposter" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#ed0090"></span>Creatief schrijven</li><li class="label">Gruwelijk eng! (KBW 2017)</li><li class="label">En toen? (KBW 2020)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="kbw2017" data-groot="../img/fantasiekaarten/fantasiekaartkbw178.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw178-klein.jpg" alt="Fantasiekaart: Gruwelvanger: ontwerp een apparaat dat spoken vangt" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li><li class="label">Gruwelijk eng! (KBW 2017)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="kbw2016 kbw2020" data-groot="../img/fantasiekaarten/fantasiekaartkbw16.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw16-klein.jpg" alt="Fantasiekaart Wie woont hier?: huisje met een begroeid dak" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li><li class="label">Voor altijd jong! (KBW 2016)</li><li class="label">En toen? (KBW 2020)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="wiewoonthier" data-groep="zonder" data-thema="kbw2016" data-groot="../img/fantasiekaarten/fantasiekaartkbw162.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw162-klein.jpg" alt="Fantasiekaart Wie woont hier?: futuristische huizen met een vliegende auto" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Wie woont hier?</li><li class="label">Voor altijd jong! (KBW 2016)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="kbw2016" data-groot="../img/fantasiekaarten/fantasiekaartkbw163.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw163-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: oude vrouw met rollator aan de rivier" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li><li class="label">Voor altijd jong! (KBW 2016)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="kbw2016" data-groot="../img/fantasiekaarten/fantasiekaartkbw164.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw164-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: vier oude mannen op een bankje" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li><li class="label">Voor altijd jong! (KBW 2016)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="kbw2016" data-groot="../img/fantasiekaarten/fantasiekaartkbw165.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw165-klein.jpg" alt="Fantasiekaart: Portretgalerij: teken iemand jong en oud" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Voor altijd jong! (KBW 2016)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="knippen" data-groep="met" data-thema="kbw2016" data-groot="../img/fantasiekaarten/fantasiekaartkbw166.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw166-klein.jpg" alt="Fantasiekaart: Schaduwverhaal: maak een collage over het leven van iemand" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Knippen en plakken</li><li class="label">Voor altijd jong! (KBW 2016)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="creatiefschrijven" data-groep="met" data-thema="kbw2016" data-groot="../img/fantasiekaarten/fantasiekaartkbw167.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw167-klein.jpg" alt="Fantasiekaart: Lettering: maak een tekst met mooie letters" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#ed0090"></span>Creatief schrijven</li><li class="label">Voor altijd jong! (KBW 2016)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="kbw2016 reizen" data-groot="../img/fantasiekaarten/fantasiekaartkbw168.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw168-klein.jpg" alt="Fantasiekaart: Touringcar: ontwerp een camper" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li><li class="label">Voor altijd jong! (KBW 2016)</li><li class="label">Op reis</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watwordtgemaakt" data-groep="zonder" data-thema="kbw2015" data-groot="../img/fantasiekaarten/fantasiekaartkbw15-01.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw15-01-klein.jpg" alt="Fantasiekaart Wat wordt gemaakt?: touw, een printplaat, wieltjes en een robot" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Wat wordt gemaakt?</li><li class="label">Raar maar waar (KBW 2015)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watwordtgemaakt" data-groep="zonder" data-thema="kbw2015" data-groot="../img/fantasiekaarten/fantasiekaartkbw15-02.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw15-02-klein.jpg" alt="Fantasiekaart Wat wordt gemaakt?: tandwielen en een opengewerkt horloge" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Wat wordt gemaakt?</li><li class="label">Raar maar waar (KBW 2015)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="kbw2015" data-groot="../img/fantasiekaarten/fantasiekaartkbw15-03.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw15-03-klein.jpg" alt="Fantasiekaart Wat zien zij?: vrouw die door een verrekijker kijkt" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li><li class="label">Raar maar waar (KBW 2015)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watzienzij" data-groep="zonder" data-thema="kbw2015" data-groot="../img/fantasiekaarten/fantasiekaartkbw15-04.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw15-04-klein.jpg" alt="Fantasiekaart Wat zien zij?: twee kinderen die door een kier kijken" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#264190"></span>Wat zien zij?</li><li class="label">Raar maar waar (KBW 2015)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="kbw2015" data-groot="../img/fantasiekaarten/fantasiekaartkbw15-05.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw15-05-klein.jpg" alt="Fantasiekaart: Heruitvinding: bedenk een nieuwe toepassing voor een voorwerp" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li><li class="label">Raar maar waar (KBW 2015)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="kbw2015" data-groot="../img/fantasiekaarten/fantasiekaartkbw15-06.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw15-06-klein.jpg" alt="Fantasiekaart: Plustorie: verzin een verhaal met vijf voorwerpen" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li><li class="label">Raar maar waar (KBW 2015)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="kbw2015 reizen" data-groot="../img/fantasiekaarten/fantasiekaartkbw15-07.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw15-07-klein.jpg" alt="Fantasiekaart: Droomlogica: teken jezelf heel klein of heel groot" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Raar maar waar (KBW 2015)</li><li class="label">Op reis</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="kbw2015" data-groot="../img/fantasiekaarten/fantasiekaartkbw15-08.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaartkbw15-08-klein.jpg" alt="Fantasiekaart: Ploffessor: teken een professor met zijn uitvinding" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Raar maar waar (KBW 2015)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="kbw2014" data-groot="../img/fantasiekaarten/feest-fantasiekaarten-kinderboekenweek2014-1.jpg">
+            <img src="../img/fantasiekaarten/feest-fantasiekaarten-kinderboekenweek2014-1-klein.jpg" alt="Fantasiekaart: Gooi, teken en versier: dobbel en teken een feest" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li><li class="label">Feest! (KBW 2014)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="kbw2014" data-groot="../img/fantasiekaarten/feest-fantasiekaarten-kinderboekenweek2014.jpg">
+            <img src="../img/fantasiekaarten/feest-fantasiekaarten-kinderboekenweek2014-klein.jpg" alt="Fantasiekaart: Gooi, teken en versier: dobbel patronen en versier" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li><li class="label">Feest! (KBW 2014)</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="" data-groep="" data-thema="sinterklaas" data-groot="../img/fantasiekaarten/fantasiekaarten-sinterklaas.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaarten-sinterklaas-klein.jpg" alt="Fantasiekaart: jutezak met pepernoten: wat zit hier in?" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label">Sinterklaas</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="watgebeurthierna" data-groep="zonder" data-thema="sinterklaas" data-groot="../img/fantasiekaarten/fantasiekaarten-sinterklaas2.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaarten-sinterklaas2-klein.jpg" alt="Fantasiekaart Wat gebeurt hierna?: ingepakt cadeautje tussen de herfstbladeren" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Wat gebeurt hierna?</li><li class="label">Sinterklaas</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="knippen" data-groep="met" data-thema="sinterklaas" data-groot="../img/fantasiekaarten/fantasiekaarten-sinterklaas3.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaarten-sinterklaas3-klein.jpg" alt="Fantasiekaart: Pakjespapier: maak je eigen inpakpapier" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Knippen en plakken</li><li class="label">Sinterklaas</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="sinterklaas" data-groot="../img/fantasiekaarten/fantasiekaarten-sinterklaas4.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaarten-sinterklaas4-klein.jpg" alt="Fantasiekaart: Vaarkaart: teken de route van de stoomboot" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Sinterklaas</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="sinterklaas" data-groot="../img/fantasiekaarten/fantasiekaarten-sinterklaas5.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaarten-sinterklaas5-klein.jpg" alt="Fantasiekaart: Strooigoed: ontwerp nieuw snoepgoed" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li><li class="label">Sinterklaas</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="sinterklaas" data-groot="../img/fantasiekaarten/fantasiekaarten-sinterklaas6.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaarten-sinterklaas6-klein.jpg" alt="Fantasiekaart: De kast van Sinterklaas: teken wat er in zijn kast hangt" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Sinterklaas</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="creatiefschrijven" data-groep="met" data-thema="sinterklaas" data-groot="../img/fantasiekaarten/fantasiekaarten-sinterklaas7.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaarten-sinterklaas7-klein.jpg" alt="Fantasiekaart: Het grote boek: schrijf in het grote boek van Sinterklaas" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#ed0090"></span>Creatief schrijven</li><li class="label">Sinterklaas</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="knippen" data-groep="met" data-thema="sinterklaas" data-groot="../img/fantasiekaarten/fantasiekaarten-sinterklaas8.jpg">
+            <img src="../img/fantasiekaarten/fantasiekaarten-sinterklaas8-klein.jpg" alt="Fantasiekaart: Dit plak je bij je pakje: maak een gedicht met letters uit tijdschriften" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#f38120"></span>Knippen en plakken</li><li class="label">Sinterklaas</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="" data-groot="../img/fantasiekaarten/themakaart-1.jpg">
+            <img src="../img/fantasiekaarten/themakaart-1-klein.jpg" alt="Fantasiekaart: Tjiep: ontwerp een vogelhuisje" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="reizen" data-groot="../img/fantasiekaarten/themakaart-2.jpg">
+            <img src="../img/fantasiekaarten/themakaart-2-klein.jpg" alt="Fantasiekaart: Schatkaart: teken een schatkaart" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li><li class="label">Op reis</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="" data-groot="../img/fantasiekaarten/themakaart-4.jpg">
+            <img src="../img/fantasiekaarten/themakaart-4-klein.jpg" alt="Fantasiekaart: Wat zien zij? Teken wat een sporter ziet" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="ontwerpen" data-groep="met" data-thema="" data-groot="../img/fantasiekaarten/themakaart-5.jpg">
+            <img src="../img/fantasiekaarten/themakaart-5-klein.jpg" alt="Fantasiekaart: Opgewekt: ontwerp een fitnessapparaat dat energie opwekt" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#00aeef"></span>Ontwerpen</li></ul>
+          </button>
+          <button type="button" class="fk-tegel" data-cat="tekenen" data-groep="met" data-thema="" data-groot="../img/fantasiekaarten/themakaart-6.jpg">
+            <img src="../img/fantasiekaarten/themakaart-6-klein.jpg" alt="Fantasiekaart: Gefelicipeerd: maak een gezonde traktatie voor een sportteam" loading="lazy" width="640" height="451">
+            <ul class="labels fk-tegel__labels"><li class="label fk-label"><span class="stip" style="--k:#8dc73f"></span>Tekenen</li></ul>
+          </button>
+        </div>
+        <p class="fk-meer"><button type="button" class="knop knop--rand" id="fk-meer" hidden>Toon meer kaarten</button></p>
+      </div>
+    </section>
+
+    <section class="sectie sectie--donker cta">
+      <div class="container">
+        <h2>Smaakt dit naar meer?</h2>
+        <p>De complete schoolsets met Klassieke Fantasiekaarten en de Fantasiekaarten met verdieping bij de vakken vind je in de webshop.</p>
+        <p class="fk-cta__knoppen">
+          <a class="knop knop--wit" href="https://payhip.com/paulinebuit">Naar de webshop</a>
+          <a class="knop knop--rand" href="https://payhip.com/paulinebuit/collection/fantasiekaarten-de-verdieping">Bekijk De Verdieping</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- GROTE WEERGAVE -->
+  <dialog class="fk-groot" id="fk-groot" aria-label="Fantasiekaart groot">
+    <button type="button" class="fk-groot__sluit" aria-label="Sluiten">×</button>
+    <img src="" alt="">
+    <div class="fk-groot__balk">
+      <ul class="labels fk-groot__titel"></ul>
+      <div class="fk-groot__knoppen">
+        <button type="button" class="knop knop--rand fk-vorige" aria-label="Vorige kaart">←</button>
+        <button type="button" class="knop knop--rand fk-volgende" aria-label="Volgende kaart">→</button>
+      </div>
+    </div>
+  </dialog>
+  <script type="application/json" id="fk-oude-ankers">{"beroepen": "kbw2021", "thuis": "kbw2023", "creatiefschrijven": "creatiefschrijven", "feest": "kbw2014", "geschiedenis": "kbw2020", "groen": "kbw2022", "knippen": "knippen", "eigenwijs": "kbw2024", "monsters": "kbw2017", "ontwerpen": "ontwerpen", "reizen": "reizen", "sint": "sinterklaas", "tekenen": "tekenen", "vriendschap": "kbw2018", "watzienzij": "watzienzij", "wiewoonthier": "wiewoonthier"}</script>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="raster">
+        <div>
+          <h6>Gegevens</h6>
+          <p>Pauline Buit<br>KvK 51355655<br>BTW NL002112461B21</p>
+        </div>
+        <div>
+          <h6>Contact</h6>
+          <p>Neem contact op via het <a href="https://docs.google.com/forms/d/e/1FAIpQLSfENztwzHC5kzH8Al3qNXaC1zB1USvnThhRaX_HegEi_tvbJw/viewform">contactformulier</a>.</p>
+        </div>
+        <div>
+          <h6>Webshop</h6>
+          <p>Fantasiekaarten, werkboeken en gratis hulpmiddelen voor zelfstandig werken vind je in de <a href="https://payhip.com/paulinebuit">webshop</a>.</p>
+        </div>
+        <div>
+          <h6>Volg mij</h6>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/paulinebuit/">LinkedIn</a></li><li><a href="https://www.instagram.com/paulinebuit/">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__onder">© 2026 Pauline Buit</div>
+    </div>
+  </footer>
+  
+  <script src="../js/fantasiekaarten.js" defer></script>
+</body>
+</html>
