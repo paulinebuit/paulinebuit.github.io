@@ -18,6 +18,13 @@
     knoppen.forEach(function (k) { k.setAttribute('aria-pressed', k.dataset.tag === tag); });
     if (geen) geen.hidden = n > 0;
   }
+  /* aantal berichten per onderwerp: telt de blokjes op de pagina */
+  knoppen.forEach(function (k) {
+    var aantal = k.querySelector('.aantal'), t = k.dataset.tag;
+    if (aantal) aantal.textContent = Array.prototype.filter.call(berichten, function (b) {
+      return !t || (' ' + b.dataset.tags + ' ').indexOf(' ' + t + ' ') > -1;
+    }).length;
+  });
   knoppen.forEach(function (k) {
     k.addEventListener('click', function () {
       tag = k.dataset.tag;
