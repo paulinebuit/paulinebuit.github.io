@@ -107,20 +107,21 @@
 @media (min-width: 700px) { .aan-de-slag { grid-template-columns: 1fr 1fr; gap: 4rem; } }
 .aan-de-slag h3 { margin-top: 0; }
 
-/* video groot afspelen */
+/* video groot afspelen; de video's zijn 4:3, dus het venster ook (anders komen er zwarte balken naast) */
 .video-groot {
-  width: min(1000px, 94vw); padding: 0; border: 0; border-radius: var(--hoek);
-  background: #111; color: var(--wit); overflow: hidden;
+  width: min(960px, 94vw, calc((100vh - 7rem) * 4 / 3)); padding: 0; border: 0; border-radius: var(--hoek);
+  background: var(--wit); color: var(--blauw-donker); overflow: hidden;
+  box-shadow: 0 1rem 3rem rgb(0 20 35 / .35);
 }
-.video-groot::backdrop { background: rgb(0 20 35 / .8); }
-.video-groot__balk { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .6rem .6rem .6rem 1rem; }
-.video-groot__titel { margin: 0; font-size: 1rem; color: var(--wit); }
+.video-groot::backdrop { background: rgb(0 20 35 / .7); }
+.video-groot__balk { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem .7rem .7rem 1.2rem; }
+.video-groot__titel { margin: 0; font-size: 1.1rem; color: var(--blauw-donker); }
 .video-groot__sluit {
-  width: 2.4rem; height: 2.4rem; border: 0; border-radius: 50%;
-  background: rgb(255 255 255 / .15); color: var(--wit); font-size: 1.4rem; line-height: 1; cursor: pointer;
+  flex: none; width: 2.4rem; height: 2.4rem; border: 0; border-radius: 50%;
+  background: var(--blauw-licht); color: var(--blauw-donker); font-size: 1.4rem; line-height: 1; cursor: pointer;
 }
-.video-groot__sluit:hover { background: rgb(255 255 255 / .3); }
-.video-groot__scherm { aspect-ratio: 16 / 9; background: #000; }
+.video-groot__sluit:hover { background: var(--blauw-tint); }
+.video-groot__scherm { aspect-ratio: 4 / 3; background: var(--blauw-licht); }
 .video-groot__scherm iframe { width: 100%; height: 100%; border: 0; display: block; }
 
 /* --- Boek ------------------------------------------------------------------ */
